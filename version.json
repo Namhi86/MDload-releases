@@ -1,23 +1,23 @@
-{
-    "app":  "MD Down",
-    "app_name":  "MD Down",
-    "version":  "2.6.7",
-    "tag":  "v2.6.7",
-    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.7/MDDown.exe",
-    "asset":  "MDDown.exe",
-    "sha256":  "FA98B149A573BE803B9A6905ECB4D9FF7DE7CFBE1053B7AA56314D8D03E40FE7",
-    "file_size":  115592400,
-    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.7/MD_Down_v2.6.7.zip",
-    "zip_asset":  "MD_Down_v2.6.7.zip",
-    "zip_sha256":  "918D9584C75F83CF40B898EC0EBE6BEA9273AC19896FD6BE1041CC706BC8C2E8",
-    "zip_file_size":  261265254,
-    "changelog":  "- Bản phát hành chính thức MD Down v2.6.7\n- Nâng cấp bảo mật bản quyền với chữ ký số bất đối xứng RSA-2048 và ẩn khóa đa tầng (giữ nguyên tương thích 100% với mọi Key cũ của khách hàng)\n- Tăng cường an toàn tự động cập nhật: bắt buộc kênh truyền HTTPS, kiểm tra toàn vẹn mã băm SHA-256 và chống tiêm lệnh PowerShell\n- Khóa chặt chế độ kiểm thử và vô hiệu hóa nạp file bản quyền trôi nổi ngoài ý muốn trên bản đóng gói chính thức\n- Duy trì hiệu năng tối đa 16 luồng Quét \u0026 Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate",
-    "release_notes":  [
-                          "Bản phát hành chính thức MD Down v2.6.7",
-                          "Nâng cấp bảo mật bản quyền với chữ ký số bất đối xứng RSA-2048 và ẩn khóa đa tầng (giữ nguyên tương thích 100% với mọi Key cũ của khách hàng)",
-                          "Tăng cường an toàn tự động cập nhật: bắt buộc kênh truyền HTTPS, kiểm tra toàn vẹn mã băm SHA-256 và chống tiêm lệnh PowerShell",
-                          "Khóa chặt chế độ kiểm thử và vô hiệu hóa nạp file bản quyền trôi nổi ngoài ý muốn trên bản đóng gói chính thức",
-                          "Duy trì hiệu năng tối đa 16 luồng Quét \u0026 Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate"
-                      ],
-    "release_date":  "2026-11-01"
+﻿{
+  "app": "MD Down",
+  "app_name": "MD Down",
+  "version": "2.6.8",
+  "tag": "v2.6.8",
+  "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.8/MDDown.exe",
+  "asset": "MDDown.exe",
+  "sha256": "7EF3BD4CF282A6772C459A353190FEA8C3BCACB97ADA35FCD546A82B3B2312A5",
+  "file_size": 115620804,
+  "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.8/MD_Down_v2.6.8.zip",
+  "zip_asset": "MD_Down_v2.6.8.zip",
+  "zip_sha256": "D9B003A09204D3BA19499F562D46486131271A9244E2EFEE7E09950AB37A1F72",
+  "zip_file_size": 261296361,
+  "changelog": "- Bản phát hành chính thức MD Down v2.6.8\n- Bổ sung bản quyền V2 dùng chữ ký số bất đối xứng Ed25519: app chỉ giữ public key, khách hàng không thể tự sinh mã kích hoạt\n- Vẫn tương thích 100% với toàn bộ key cũ (không phải đổi key)\n- Sửa lỗi phần mềm tự khoá sau 5 phút khi không kết nối được máy chủ bản quyền\n- Nhận đúng mã kích hoạt khi dán từ Zalo/chat bị ngắt dòng giữa chừng",
+  "release_notes": [
+    "Bản phát hành chính thức MD Down v2.6.8",
+    "Bổ sung bản quyền V2 dùng chữ ký số bất đối xứng Ed25519",
+    "Vẫn tương thích 100% với toàn bộ key cũ",
+    "Sửa lỗi tự khoá sau 5 phút khi mất kết nối máy chủ bản quyền",
+    "Nhận đúng mã kích hoạt khi dán từ chat bị ngắt dòng"
+  ],
+  "release_date": "2026-11-03"
 }
