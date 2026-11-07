@@ -1,23 +1,23 @@
 {
-    "app":  "MD Down",
-    "app_name":  "MD Down",
-    "version":  "2.6.7",
-    "tag":  "v2.6.7",
-    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.7/MDDown.exe",
-    "asset":  "MDDown.exe",
-    "sha256":  "FA98B149A573BE803B9A6905ECB4D9FF7DE7CFBE1053B7AA56314D8D03E40FE7",
-    "file_size":  115592400,
-    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.7/MD_Down_v2.6.7.zip",
-    "zip_asset":  "MD_Down_v2.6.7.zip",
-    "zip_sha256":  "918D9584C75F83CF40B898EC0EBE6BEA9273AC19896FD6BE1041CC706BC8C2E8",
-    "zip_file_size":  261265254,
-    "changelog":  "- Bản phát hành chính thức MD Down v2.6.7\n- Nâng cấp bảo mật bản quyền với chữ ký số bất đối xứng RSA-2048 và ẩn khóa đa tầng (giữ nguyên tương thích 100% với mọi Key cũ của khách hàng)\n- Tăng cường an toàn tự động cập nhật: bắt buộc kênh truyền HTTPS, kiểm tra toàn vẹn mã băm SHA-256 và chống tiêm lệnh PowerShell\n- Khóa chặt chế độ kiểm thử và vô hiệu hóa nạp file bản quyền trôi nổi ngoài ý muốn trên bản đóng gói chính thức\n- Duy trì hiệu năng tối đa 16 luồng Quét \u0026 Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate",
-    "release_notes":  [
-                          "Bản phát hành chính thức MD Down v2.6.7",
-                          "Nâng cấp bảo mật bản quyền với chữ ký số bất đối xứng RSA-2048 và ẩn khóa đa tầng (giữ nguyên tương thích 100% với mọi Key cũ của khách hàng)",
-                          "Tăng cường an toàn tự động cập nhật: bắt buộc kênh truyền HTTPS, kiểm tra toàn vẹn mã băm SHA-256 và chống tiêm lệnh PowerShell",
-                          "Khóa chặt chế độ kiểm thử và vô hiệu hóa nạp file bản quyền trôi nổi ngoài ý muốn trên bản đóng gói chính thức",
-                          "Duy trì hiệu năng tối đa 16 luồng Quét \u0026 Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate"
-                      ],
-    "release_date":  "2026-11-01"
+    "app": "MD Down",
+    "app_name": "MD Down",
+    "version": "2.6.9",
+    "tag": "v2.6.9",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MDDown.exe",
+    "asset": "MDDown.exe",
+    "sha256": "7328FEB5E9232E0CDF81E1D0873082640AE10A1806856B1D672D4BD442D77DAC",
+    "file_size": 115648767,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MD_Down_v2.6.9.zip",
+    "zip_asset": "MD_Down_v2.6.9.zip",
+    "zip_sha256": "A1F2E9489BD55E0703268EC609CE65BA868D5394BEB4E21BD5C3E199AD8E2A67",
+    "zip_file_size": 114882156,
+    "changelog": "- Bản phát hành chính thức MD Down v2.6.9\n- Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)\n- Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key\n- Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)\n- Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate",
+    "release_notes": [
+        "Bản phát hành chính thức MD Down v2.6.9",
+        "Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)",
+        "Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key",
+        "Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)",
+        "Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate"
+    ],
+    "release_date": "2026-11-07"
 }
