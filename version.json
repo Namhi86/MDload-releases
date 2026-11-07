@@ -1,23 +1,23 @@
-﻿{
-  "app": "MD Down",
-  "app_name": "MD Down",
-  "version": "2.6.8",
-  "tag": "v2.6.8",
-  "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.8/MDDown.exe",
-  "asset": "MDDown.exe",
-  "sha256": "7EF3BD4CF282A6772C459A353190FEA8C3BCACB97ADA35FCD546A82B3B2312A5",
-  "file_size": 115620804,
-  "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.8/MD_Down_v2.6.8.zip",
-  "zip_asset": "MD_Down_v2.6.8.zip",
-  "zip_sha256": "D9B003A09204D3BA19499F562D46486131271A9244E2EFEE7E09950AB37A1F72",
-  "zip_file_size": 261296361,
-  "changelog": "- Bản phát hành chính thức MD Down v2.6.8\n- Bổ sung bản quyền V2 dùng chữ ký số bất đối xứng Ed25519: app chỉ giữ public key, khách hàng không thể tự sinh mã kích hoạt\n- Vẫn tương thích 100% với toàn bộ key cũ (không phải đổi key)\n- Sửa lỗi phần mềm tự khoá sau 5 phút khi không kết nối được máy chủ bản quyền\n- Nhận đúng mã kích hoạt khi dán từ Zalo/chat bị ngắt dòng giữa chừng",
-  "release_notes": [
-    "Bản phát hành chính thức MD Down v2.6.8",
-    "Bổ sung bản quyền V2 dùng chữ ký số bất đối xứng Ed25519",
-    "Vẫn tương thích 100% với toàn bộ key cũ",
-    "Sửa lỗi tự khoá sau 5 phút khi mất kết nối máy chủ bản quyền",
-    "Nhận đúng mã kích hoạt khi dán từ chat bị ngắt dòng"
-  ],
-  "release_date": "2026-11-03"
+{
+    "app": "MD Down",
+    "app_name": "MD Down",
+    "version": "2.6.9",
+    "tag": "v2.6.9",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MDDown.exe",
+    "asset": "MDDown.exe",
+    "sha256": "7328FEB5E9232E0CDF81E1D0873082640AE10A1806856B1D672D4BD442D77DAC",
+    "file_size": 115648767,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MD_Down_v2.6.9.zip",
+    "zip_asset": "MD_Down_v2.6.9.zip",
+    "zip_sha256": "A1F2E9489BD55E0703268EC609CE65BA868D5394BEB4E21BD5C3E199AD8E2A67",
+    "zip_file_size": 114882156,
+    "changelog": "- Bản phát hành chính thức MD Down v2.6.9\n- Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)\n- Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key\n- Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)\n- Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate",
+    "release_notes": [
+        "Bản phát hành chính thức MD Down v2.6.9",
+        "Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)",
+        "Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key",
+        "Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)",
+        "Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate"
+    ],
+    "release_date": "2026-11-07"
 }
