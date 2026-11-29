@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.6.9",
-    "tag": "v2.6.9",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MDDown.exe",
+    "version": "2.7.0",
+    "tag": "v2.7.0",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.0/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "7328FEB5E9232E0CDF81E1D0873082640AE10A1806856B1D672D4BD442D77DAC",
-    "file_size": 115648767,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.6.9/MD_Down_v2.6.9.zip",
-    "zip_asset": "MD_Down_v2.6.9.zip",
-    "zip_sha256": "A1F2E9489BD55E0703268EC609CE65BA868D5394BEB4E21BD5C3E199AD8E2A67",
-    "zip_file_size": 114882156,
-    "changelog": "- Bản phát hành chính thức MD Down v2.6.9\n- Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)\n- Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key\n- Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)\n- Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate",
+    "sha256": "CD2AB1F317BCC157ED6F0DDFB14E668DAFEACDD255328A4DAA5B16BF81E95FDC",
+    "file_size": 115709648,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.0/MD_Down_v2.7.0.zip",
+    "zip_asset": "MD_Down_v2.7.0.zip",
+    "zip_sha256": "1F1EED8F089E393C1342BE0A44DB5F6CB16AC7529F8375B0DBED4019AEC9E4DC",
+    "zip_file_size": 123708555,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.0\n- Mở rộng Quét & Tải hàng loạt đa nền tảng (8 nền tảng): TikTok, Facebook Reels, Instagram Reels, YouTube / Shorts, Douyin Không Logo, Tiểu Hồng Thư (XHS) Không Logo, Pinterest và Threads\n- Hỗ trợ tự động nhận diện và chuyển sang tab Video khi quét các kênh TikTok dạng Nhà sáng tạo Phim ngắn (Short Drama Creator)\n- Tích hợp tìm kiếm video theo từ khóa và bộ lọc nền tảng trực tiếp ngay trong bảng Quét & Tải\n- Đồng bộ kích hoạt bản quyền tự động từ xa theo Mã máy qua MD License Center (Ed25519 V2) và bảo vệ tương thích ngược 100%",
     "release_notes": [
-        "Bản phát hành chính thức MD Down v2.6.9",
-        "Đồng bộ hoàn chỉnh cơ chế Kích hoạt tự động từ xa theo Mã máy qua máy chủ Cloudflare D1 (MD License Center)",
-        "Tự động check-in Mã máy khi mở app, tự động mở khóa tức thì khi Admin cấp quyền/gia hạn/bỏ thu hồi từ xa mà không cần nhập Key",
-        "Bảo vệ tương thích ngược 100% cho toàn bộ khách hàng đang dùng Key HMAC cũ và Key Ed25519 V2 (MDDOWN2.)",
-        "Duy trì hiệu năng tối đa 16 luồng Quét & Tải song song, tối ưu HTTP/TLS Keep-Alive và quét TikTok Shop / Facebook / Instagram Affiliate"
+        "Bản phát hành chính thức MD Down v2.7.0",
+        "Mở rộng Quét & Tải hàng loạt đa nền tảng (8 nền tảng): TikTok, Facebook, Instagram, YouTube/Shorts, Douyin & Tiểu Hồng Thư Không Logo, Pinterest, Threads",
+        "Hỗ trợ tự động nhận diện và chuyển sang tab Video khi quét các kênh TikTok dạng Nhà sáng tạo Phim ngắn (Short Drama Creator)",
+        "Tích hợp tìm kiếm video theo từ khóa và bộ lọc nền tảng trực tiếp ngay trong bảng Quét & Tải",
+        "Đồng bộ kích hoạt bản quyền tự động từ xa theo Mã máy qua MD License Center (Ed25519 V2) và bảo vệ tương thích ngược 100%"
     ],
-    "release_date": "2026-11-07"
+    "release_date": "2026-11-29"
 }
