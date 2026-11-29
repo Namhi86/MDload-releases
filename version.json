@@ -1,23 +1,22 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.1",
-    "tag": "v2.7.1",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.1/MDDown.exe",
+    "version": "2.7.2",
+    "tag": "v2.7.2",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.2/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "4327C861D38CC962CC6E3B374E8790B121C0CE9E37AE063AD559F6CF7790FE33",
-    "file_size": 115711162,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.1/MD_Down_v2.7.1.zip",
-    "zip_asset": "MD_Down_v2.7.1.zip",
-    "zip_sha256": "77F857C424ACF9FA7948930D3C9442F4E33DF0F61D53BD653D18B073ED71B596",
-    "zip_file_size": 123709355,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.1\n- Nâng giới hạn tối đa lên 32 luồng Quét song song và 64 luồng Tải video song song\n- Sửa triệt để lỗi dừng cuộn phân trang ở 32 video trên các kênh TikTok dạng Nhà sáng tạo Phim ngắn (Short Drama Creator)\n- Mở rộng Quét & Tải hàng loạt đa nền tảng (8 nền tảng): TikTok, Facebook, Instagram, YouTube/Shorts, Douyin & Tiểu Hồng Thư Không Logo, Pinterest, Threads\n- Đồng bộ kích hoạt bản quyền tự động từ xa theo Mã máy qua MD License Center (Ed25519 V2)",
+    "sha256": "FBCC8D860723557E50B4318EF72260A1FB6868D36C1312DBE7B81DE4D3701083",
+    "file_size": 115713531,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.2/MD_Down_v2.7.2.zip",
+    "zip_asset": "MD_Down_v2.7.2.zip",
+    "zip_sha256": "CC3612F208E39F0904B0AE94B5E688DAC1AF609AEEAB0CFDAB1892BF115433D1",
+    "zip_file_size": 123712222,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.2\n- Hiển thị trực tiếp từng lô video lên bảng Danh sách video theo thời gian thực ngay trong lúc đang quét\n- Giữ nguyên 100% toàn bộ danh sách video đã quét được (tự động tích chọn sẵn để tải ngay) khi người dùng bấm nút DỪNG ở bất kỳ thời điểm nào\n- Hỗ trợ tối đa 32 luồng Quét song song và 64 luồng Tải video song song trên 8 nền tảng",
     "release_notes": [
-        "Bản phát hành chính thức MD Down v2.7.1",
-        "Nâng giới hạn tối đa lên 32 luồng Quét song song và 64 luồng Tải video song song",
-        "Sửa triệt để lỗi dừng cuộn phân trang ở 32 video trên các kênh TikTok dạng Nhà sáng tạo Phim ngắn (Short Drama Creator)",
-        "Mở rộng Quét & Tải hàng loạt 8 nền tảng: TikTok, FB, IG, YouTube/Shorts, Douyin & Tiểu Hồng Thư Không Logo, Pinterest, Threads",
-        "Đồng bộ kích hoạt bản quyền tự động từ xa theo Mã máy qua MD License Center (Ed25519 V2)"
+        "Bản phát hành chính thức MD Down v2.7.2",
+        "Hiển thị trực tiếp từng lô video lên bảng Danh sách video theo thời gian thực ngay trong lúc đang quét",
+        "Giữ nguyên 100% toàn bộ danh sách video đã quét được (tự động tích chọn sẵn để tải ngay) khi bấm nút DỪNG ở bất kỳ thời điểm nào",
+        "Hỗ trợ tối đa 32 luồng Quét song song và 64 luồng Tải video song song trên 8 nền tảng"
     ],
     "release_date": "2026-11-29"
 }
