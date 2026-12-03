@@ -1,23 +1,22 @@
 ﻿{
     "app":  "MD Down",
     "app_name":  "MD Down",
-    "version":  "2.7.6",
-    "tag":  "v2.7.6",
-    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.6/MDDown.exe",
+    "version":  "2.7.7",
+    "tag":  "v2.7.7",
+    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.7/MDDown.exe",
     "asset":  "MDDown.exe",
-    "sha256":  "715D9388FD7C71CDEEAF590265AAA61A3F466778D360B0F16637E1E103280057",
-    "file_size":  115371524,
-    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.6/MD_Down_v2.7.6.zip",
-    "zip_asset":  "MD_Down_v2.7.6.zip",
-    "zip_sha256":  "6A4AE974FB304B7BFC1AFD4B615E9D9FD784E5DEDFA717986CD97D4573A39E50",
-    "zip_file_size":  114556278,
-    "changelog":  "- Bản phát hành chính thức MD Down v2.7.6\n- Giao diện trắng tối giản chuẩn HTML tông Xanh Lá Non Dịu (#558B2F): bỏ hộp QR to khỏi Sidebar, đồng bộ toàn bộ nút/dropdown trắng viền mảnh\n- Đưa nút Cập nhật phiên bản ra ngoài thanh tiêu đề góc trên phải\n- Gỡ gọn tab TikTok Shop và Xu hướng Tìm kiếm, tối ưu chống lag khi quét/tải hàng nghìn video",
+    "sha256":  "9023873870F2B296DDADFA8E7DA6591AC65D96C2DD8414A9DC4392525C5ECB3B",
+    "file_size":  115372280,
+    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.7/MD_Down_v2.7.7.zip",
+    "zip_asset":  "MD_Down_v2.7.7.zip",
+    "zip_sha256":  "F78F9C264662E60659A37FFC65D40E483B272B7CC49D1B3044A4914D87CE7C8F",
+    "zip_file_size":  114557688,
+    "changelog":  "- Bản phát hành chính thức MD Down v2.7.7\n- Đồng bộ 100% giao diện trắng tối giản chuẩn HTML tông Xanh Lá Non Dịu (#558B2F) trên tất cả các tab (Quét \u0026 Tải, Tiếp thị Facebook, Tiếp thị Instagram, Cài đặt)\n- Bỏ toàn bộ nút/dropdown màu tối và checkbox xanh dương ở tab Facebook \u0026 Instagram\n- Thanh tiêu đề trên cùng tự đổi theo từng tab đang mở; sửa gọn dòng Hạn dùng ở chân Sidebar không bị đè chữ",
     "release_notes":  [
-                          "Bản phát hành chính thức MD Down v2.7.6",
-                          "Giao diện trắng tối giản chuẩn HTML tông Xanh Lá Non Dịu (#558B2F)",
-                          "Sidebar 3 nhóm gọn sạch, đưa mã QR Zalo vào mục Hỗ trợ",
-                          "Đồng bộ nút \u0026 dropdown trắng viền mảnh, bỏ hoàn toàn màu tối/sặc sỡ",
-                          "Nút Cập nhật phiên bản ngoài thanh tiêu đề và tối ưu chống lag khi tải"
+                          "Bản phát hành chính thức MD Down v2.7.7",
+                          "Đồng bộ 100% nút, dropdown và checkbox Xanh Lá Non Dịu trên tab Facebook \u0026 Instagram",
+                          "Thanh tiêu đề trên cùng tự đổi theo từng mục đang mở giống bản HTML",
+                          "Sửa gọn dòng Hạn dùng (DD/MM/YYYY) ở chân Sidebar không bị tràn chữ"
                       ],
     "release_date":  "2026-12-03"
 }
