@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.4",
-    "tag": "v2.7.4",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.4/MDDown.exe",
+    "version": "2.7.5",
+    "tag": "v2.7.5",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.5/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "FFBA0570F72FC6C6D344C1C7E99205B9BD4EE08E245F8CD62CA6CD7C0D214A69",
-    "file_size": 115715303,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.4/MD_Down_v2.7.4.zip",
-    "zip_asset": "MD_Down_v2.7.4.zip",
-    "zip_sha256": "EE74937919A377449EF282C458A1CF0AF3FC3601CCEA69EA1F09E799AF012ABA",
-    "zip_file_size": 123714331,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.4\n- Sửa triệt để lỗi tải video (No video formats found / Url parsing failed) trên các kênh Phim ngắn TikTok (Short Drama Creator) bằng cơ chế bắt & tải trực tiếp MP4 gốc Không Logo siêu tốc\n- Đồng bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E) và tự động tạo Shortcut ngoài màn hình chính (Desktop)\n- Hiển thị trực tiếp video lên bảng theo thời gian thực khi quét và giữ nguyên 100% danh sách khi bấm DỪNG\n- Hỗ trợ tối đa 32 luồng Quét / 64 luồng Tải trên 8 nền tảng",
+    "sha256": "B1DF72813A5B696771D94E918DB767600EB233155E7E3AA5F7AB8888C43D40A4",
+    "file_size": 115372432,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.5/MD_Down_v2.7.5.zip",
+    "zip_asset": "MD_Down_v2.7.5.zip",
+    "zip_sha256": "5F35C3DBCEAC34C7417AF0345C2467D907F381184B98F2E2559CFFA77975BD86",
+    "zip_file_size": 114556896,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.5\n- Đồng bộ giao diện trắng tối giản tông Xanh Lá Non Dịu (#558B2F) dễ nhìn, ít màu mè rối mắt\n- Đưa nút 'Cập nhật phiên bản' ra ngoài thanh tiêu đề góc trên phải để kiểm tra nhanh từ mọi tab\n- Gỡ gọn tab TikTok Shop và Xu hướng Tìm kiếm, giúp ứng dụng nhẹ hơn và gọn gàng hơn\n- Tối ưu chống lag toàn diện: bỏ gc.collect() gây khựng, gom cập nhật bảng khi quét và chỉ hiển thị số lượng tổng hợp khi tải (nhanh hơn 300x-480x với 3.000 video)",
     "release_notes": [
-        "Bản phát hành chính thức MD Down v2.7.4",
-        "Sửa triệt để lỗi tải video trên các kênh Phim ngắn TikTok (Short Drama Creator) bằng luồng MP4 gốc Không Logo siêu tốc",
-        "Đồng bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E) và tự động tạo Shortcut ngoài màn hình chính (Desktop)",
-        "Hiển thị trực tiếp video lên bảng theo thời gian thực khi quét và giữ nguyên 100% danh sách khi bấm DỪNG",
-        "Hỗ trợ tối đa 32 luồng Quét / 64 luồng Tải trên 8 nền tảng"
+        "Bản phát hành chính thức MD Down v2.7.5",
+        "Đồng bộ giao diện trắng tối giản tông Xanh Lá Non Dịu (#558B2F) dễ nhìn",
+        "Đưa nút 'Cập nhật phiên bản' ra ngoài thanh tiêu đề góc trên phải",
+        "Gỡ gọn tab TikTok Shop và Xu hướng Tìm kiếm, tối ưu dung lượng đóng gói",
+        "Tối ưu chống lag khi quét/tải hàng nghìn video (hiển thị tổng hợp số lượng, gom lịch cập nhật UI)"
     ],
     "release_date": "2026-12-03"
 }
