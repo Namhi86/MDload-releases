@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.3",
-    "tag": "v2.7.3",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.3/MDDown.exe",
+    "version": "2.7.4",
+    "tag": "v2.7.4",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.4/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "C8E339DAF76990BE4D4E1D7D68748B89D17922FD88039F10581D5989D16C6BB7",
-    "file_size": 115713776,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.3/MD_Down_v2.7.3.zip",
-    "zip_asset": "MD_Down_v2.7.3.zip",
-    "zip_sha256": "A74E7F95D194FCDD416D6FD6F58A61EB12F33868280FAC1936DF81BAD92C53F3",
-    "zip_file_size": 123712621,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.3\n- Đồng bộ toàn bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E Daylight Workstation) tinh gọn, dễ nhìn trên mọi tab và hộp thoại\n- Tự động tạo/cập nhật Shortcut MD Down ngoài màn hình chính (Desktop) khi cài đặt hoặc chạy file EXE\n- Hiển thị trực tiếp video lên bảng theo thời gian thực khi quét và giữ nguyên 100% danh sách khi bấm DỪNG\n- Hỗ trợ tối đa 32 luồng Quét / 64 luồng Tải trên 8 nền tảng",
+    "sha256": "FFBA0570F72FC6C6D344C1C7E99205B9BD4EE08E245F8CD62CA6CD7C0D214A69",
+    "file_size": 115715303,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.4/MD_Down_v2.7.4.zip",
+    "zip_asset": "MD_Down_v2.7.4.zip",
+    "zip_sha256": "EE74937919A377449EF282C458A1CF0AF3FC3601CCEA69EA1F09E799AF012ABA",
+    "zip_file_size": 123714331,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.4\n- Sửa triệt để lỗi tải video (No video formats found / Url parsing failed) trên các kênh Phim ngắn TikTok (Short Drama Creator) bằng cơ chế bắt & tải trực tiếp MP4 gốc Không Logo siêu tốc\n- Đồng bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E) và tự động tạo Shortcut ngoài màn hình chính (Desktop)\n- Hiển thị trực tiếp video lên bảng theo thời gian thực khi quét và giữ nguyên 100% danh sách khi bấm DỪNG\n- Hỗ trợ tối đa 32 luồng Quét / 64 luồng Tải trên 8 nền tảng",
     "release_notes": [
-        "Bản phát hành chính thức MD Down v2.7.3",
-        "Đồng bộ toàn bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E Daylight Workstation) trên mọi tab và hộp thoại",
-        "Tự động tạo/cập nhật Shortcut MD Down ngoài màn hình chính (Desktop) khi cài đặt hoặc chạy file EXE",
+        "Bản phát hành chính thức MD Down v2.7.4",
+        "Sửa triệt để lỗi tải video trên các kênh Phim ngắn TikTok (Short Drama Creator) bằng luồng MP4 gốc Không Logo siêu tốc",
+        "Đồng bộ Giao Diện Sáng Màu Ngọc Lục Bảo (#0F766E) và tự động tạo Shortcut ngoài màn hình chính (Desktop)",
         "Hiển thị trực tiếp video lên bảng theo thời gian thực khi quét và giữ nguyên 100% danh sách khi bấm DỪNG",
         "Hỗ trợ tối đa 32 luồng Quét / 64 luồng Tải trên 8 nền tảng"
     ],
-    "release_date": "2026-11-29"
+    "release_date": "2026-12-03"
 }
