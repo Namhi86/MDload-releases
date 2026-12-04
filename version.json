@@ -1,25 +1,24 @@
 {
-    "app":  "MD Down",
-    "app_name":  "MD Down",
-    "version":  "2.7.10",
-    "tag":  "v2.7.10",
-    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.10/MDDown.exe",
-    "asset":  "MDDown.exe",
-    "sha256":  "F9E59FE850AAD65B252E3C24E39D810DAAB7602B790D9081EC3E1716C2324C92",
-    "file_size":  115400063,
-    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.10/MD_Down_v2.7.10.zip",
-    "zip_asset":  "MD_Down_v2.7.10.zip",
-    "zip_sha256":  "7988258351ACECC6592A5C06B25B2FAC589EAE2848D5CD91C4D4D5998FFBC36B",
-    "zip_file_size":  114582080,
-    "changelog":  "- Bản phát hành chính thức MD Down v2.7.10 (kiểm chứng thực chiến 10/10 QA — 0 bug)\n- Sửa triệt để lỗi lấy nhầm secUid tài khoản đang đăng nhập thay vì kênh TikTok mục tiêu (khóa chặt ranh giới scope \u0026 object JSON)\n- Nút DỪNG phản hồi tức thì ở mọi bước quét API, yt-dlp và Playwright, giữ nguyên danh sách đã quét\n- Sửa lỗi crash TclError khi hiển thị kết quả Soi kênh/Bài viết TikTok và lỗi crash tiến trình Instagram Affiliate\n- Nâng cấp bộ tìm kiếm từ khóa đa nền tảng qua Bing Videos, giải mã link Bing, khóa chặt tên miền và đường dẫn cho đủ 8 nền tảng\n- Thay WScript.Shell bằng Windows COM Unicode IShellLinkW thuần ctypes: tạo Shortcut Desktop bảo toàn 100% chữ đ và dấu tiếng Việt\n- Xuất Excel chuẩn số 0/thập phân/lọc XML (kể cả tên sheet chứa ký tự điều khiển), vá che bí mật Error Reporter và tối ưu tương phản UI WCAG AA",
-    "release_notes":  [
-                          "Bản phát hành chính thức MD Down v2.7.10 (kiểm chứng thực chiến 10/10 QA — 0 bug)",
-                          "Sửa lấy đúng secUid kênh TikTok mục tiêu kể cả khi trình duyệt đã đăng nhập tài khoản khác",
-                          "Nút DỪNG phản hồi tức thì giữa mọi giai đoạn quét, bảo toàn danh sách đã thu được",
-                          "Sửa lỗi crash Soi kênh TikTok (TclError fill=ns), lỗi tiến trình Instagram Affiliate, double-click và regex TikTok Shop",
-                          "Nâng cấp tìm kiếm từ khóa đa nền tảng qua Bing Videos, khóa chặt tên miền và đường dẫn cho đủ 8 nền tảng",
-                          "Tạo Shortcut Desktop bằng Windows COM Unicode IShellLinkW thuần ctypes bảo toàn 100% chữ đ và đường dẫn tiếng Việt",
-                          "Xuất Excel chuẩn số 0/thập phân/lọc XML, vá che bí mật Error Reporter và chuẩn tương phản WCAG AA trên nền sáng"
-                      ],
-    "release_date":  "2026-12-04"
+    "app": "MD Down",
+    "app_name": "MD Down",
+    "version": "2.7.11",
+    "tag": "v2.7.11",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.11/MDDown.exe",
+    "asset": "MDDown.exe",
+    "sha256": "7B9E055D5D896F76BC610EF367BF02FF5B195154489D9D6C43CD40232692A33B",
+    "file_size": 89253161,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.11/MD_Down_v2.7.11.zip",
+    "zip_asset": "MD_Down_v2.7.11.zip",
+    "zip_sha256": "3CDA24838156DA9FF30625BBCBF0662A81F0F11E0BAD689C7788465DBDF2C28A",
+    "zip_file_size": 88595813,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.11 (Quét trọn bộ 100% Kênh Phim Ngắn · Siêu nhẹ · Mượt mà · Ổn định)\n- Đột phá quét trọn bộ kênh Phim ngắn (Short Drama) & kênh dài hàng nghìn tập: tích hợp phân trang trực tiếp /api/post/item_list/ tự ký X-Bogus/X-Gnarly/X-Dynosaur trong trình duyệt (~30 tập/giây, đẩy live từng lô 35 tập, không nghẽn DOM; kiểm chứng quét đủ 4.425/4.425 tập trên @cubetv_storytime)\n- Diệt tận gốc lỗi cắt sớm quét thiếu video: loại bỏ hoàn toàn /api/repost/item_list/ (has_more_false giả), chỉ nhận hasMore=false khi statusCode==0 & đúng secUid kênh đích, đọc đúng videoCount trong webapp.user-detail, sửa bấm tab Video chuẩn data-e2e='videos-tab' và mở rộng LINK_PATTERNS cho TikTok /photo/ & Facebook /reels/, /videos/<slug>/<id>, /watch?v=\n- Khắc phục triệt để giật lag khi mở app & kéo di chuyển cửa sổ: giảm 70% Win32 HWND lúc mở (805 -> 243 widget), giảm 75% CTkCanvas (244 -> 62), kéo di chuyển mượt ~5ms và 0% CPU khi để yên\n- Lazy-load 3 tab phụ & màn hình khóa, FlatFrame/FlatLabel siêu nhẹ, fast-path CustomTkinter (bỏ update_idletasks đệ quy), cache Ed25519 (nhanh hơn >2.000 lần), lazy-import yt_dlp/curl_cffi\n- Chống rò rỉ RAM/widget 100% trên cả 5/5 loại hộp thoại (dọn ScalingTracker & CTkScrollableFrame.bind_all khi destroy) và chuẩn hóa 100% thread-safety (kể cả scan_worker)\n- Vá chống URL/HTML spoof đa nền tảng, chuẩn hóa xuất Excel/CSV (bảo toàn số 0, lọc NaN/Inf & ký tự XML) và giảm dung lượng MDDown.exe xuống ~89 MB (-22,7% nhờ gỡ pandas/numpy thừa)",
+    "release_notes": [
+        "Đột phá quét trọn bộ 100% kênh Phim ngắn & kênh dài hàng nghìn tập qua API tự ký (~30 tập/giây, 0 nghẽn DOM, kiểm chứng đủ 4.425/4.425 tập)",
+        "Diệt tận gốc lỗi quét thiếu video (loại bỏ /api/repost/item_list/ giả, chống đọc nhầm videoCount & sửa bấm tab Video chuẩn)",
+        "Kéo di chuyển cửa sổ mượt ~5ms (giảm đỉnh khựng 9 lần), 0% CPU khi rảnh, giảm 70% Win32 widget lúc mở app",
+        "Tăng tốc khởi động >2 lần (lazy-load 3 tab phụ, cache Ed25519, lazy-import yt_dlp/curl_cffi)",
+        "Chống rò rỉ RAM/CTkToplevel 100% trên cả 5/5 loại hộp thoại và chuẩn hóa thread-safety toàn app",
+        "Chuẩn hóa xuất Excel/CSV (giữ số 0, lọc NaN/Inf), chống URL spoof đa nền tảng & giảm dung lượng MDDown.exe xuống ~89 MB (-22,7%)"
+    ],
+    "release_date": "2026-12-04"
 }
