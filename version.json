@@ -1,23 +1,25 @@
-﻿{
+{
     "app":  "MD Down",
     "app_name":  "MD Down",
-    "version":  "2.7.9",
-    "tag":  "v2.7.9",
-    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.9/MDDown.exe",
+    "version":  "2.7.10",
+    "tag":  "v2.7.10",
+    "download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.10/MDDown.exe",
     "asset":  "MDDown.exe",
-    "sha256":  "F9FC42A8BC720414AC9E7A55A56438D3A82D02C41A6714C3779086E2CE1E4F97",
-    "file_size":  115382183,
-    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.9/MD_Down_v2.7.9.zip",
-    "zip_asset":  "MD_Down_v2.7.9.zip",
-    "zip_sha256":  "D655D063271871B8A08AA22DF7809BB7215AC433EB75D089C906EFAA7A74CBF6",
-    "zip_file_size":  114566066,
-    "changelog":  "- Bản phát hành chính thức MD Down v2.7.9\n- Khắc phục triệt để tình trạng quét thiếu video trên mọi nền tảng (TikTok, Phim ngắn, Facebook, Instagram, Douyin, Tiểu Hồng Thư, Threads)\n- Tăng ngưỡng chờ cuối kênh + nhích cuộn phá kẹt IntersectionObserver giúp quét mượt hàng trăm đến hàng nghìn video không bị cắt giữa chừng\n- Tự phát hiện Captcha: khi ẩn trình duyệt tự thông báo và mở cửa sổ trình duyệt giữ cookie chờ giải tối đa 90 giây rồi tự quét bù\n- Đối chiếu videoCount thực tế của kênh: nếu bước quét nhanh lấy thiếu (\u003c 95% và thiếu \u003e= 3 video) tự động quét bù và gộp không trùng ID\n- Đặt khóa giới hạn trình duyệt song song (tối đa 2 khi không Proxy / 6 khi có Proxy) tránh treo RAM và khóa IP",
+    "sha256":  "F9E59FE850AAD65B252E3C24E39D810DAAB7602B790D9081EC3E1716C2324C92",
+    "file_size":  115400063,
+    "zip_download_url":  "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.10/MD_Down_v2.7.10.zip",
+    "zip_asset":  "MD_Down_v2.7.10.zip",
+    "zip_sha256":  "7988258351ACECC6592A5C06B25B2FAC589EAE2848D5CD91C4D4D5998FFBC36B",
+    "zip_file_size":  114582080,
+    "changelog":  "- Bản phát hành chính thức MD Down v2.7.10 (kiểm chứng thực chiến 10/10 QA — 0 bug)\n- Sửa triệt để lỗi lấy nhầm secUid tài khoản đang đăng nhập thay vì kênh TikTok mục tiêu (khóa chặt ranh giới scope \u0026 object JSON)\n- Nút DỪNG phản hồi tức thì ở mọi bước quét API, yt-dlp và Playwright, giữ nguyên danh sách đã quét\n- Sửa lỗi crash TclError khi hiển thị kết quả Soi kênh/Bài viết TikTok và lỗi crash tiến trình Instagram Affiliate\n- Nâng cấp bộ tìm kiếm từ khóa đa nền tảng qua Bing Videos, giải mã link Bing, khóa chặt tên miền và đường dẫn cho đủ 8 nền tảng\n- Thay WScript.Shell bằng Windows COM Unicode IShellLinkW thuần ctypes: tạo Shortcut Desktop bảo toàn 100% chữ đ và dấu tiếng Việt\n- Xuất Excel chuẩn số 0/thập phân/lọc XML (kể cả tên sheet chứa ký tự điều khiển), vá che bí mật Error Reporter và tối ưu tương phản UI WCAG AA",
     "release_notes":  [
-                          "Bản phát hành chính thức MD Down v2.7.9",
-                          "Chống dừng cuộn sớm \u0026 nhích cuộn phá kẹt trên tất cả nền tảng (TikTok, FB, IG, Douyin, XHS, Threads)",
-                          "Tự phát hiện Captcha \u0026 tự mở cửa sổ trình duyệt khi đang ẩn để giải xác minh rồi quét tiếp",
-                          "Đối chiếu videoCount kênh TikTok: tự động quét bù \u0026 gộp không trùng ID khi bước nhanh lấy thiếu",
-                          "Khóa giới hạn trình duyệt song song (2 không Proxy / 6 có Proxy) chống tràn RAM và khóa IP"
+                          "Bản phát hành chính thức MD Down v2.7.10 (kiểm chứng thực chiến 10/10 QA — 0 bug)",
+                          "Sửa lấy đúng secUid kênh TikTok mục tiêu kể cả khi trình duyệt đã đăng nhập tài khoản khác",
+                          "Nút DỪNG phản hồi tức thì giữa mọi giai đoạn quét, bảo toàn danh sách đã thu được",
+                          "Sửa lỗi crash Soi kênh TikTok (TclError fill=ns), lỗi tiến trình Instagram Affiliate, double-click và regex TikTok Shop",
+                          "Nâng cấp tìm kiếm từ khóa đa nền tảng qua Bing Videos, khóa chặt tên miền và đường dẫn cho đủ 8 nền tảng",
+                          "Tạo Shortcut Desktop bằng Windows COM Unicode IShellLinkW thuần ctypes bảo toàn 100% chữ đ và đường dẫn tiếng Việt",
+                          "Xuất Excel chuẩn số 0/thập phân/lọc XML, vá che bí mật Error Reporter và chuẩn tương phản WCAG AA trên nền sáng"
                       ],
     "release_date":  "2026-12-04"
 }
