@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.15",
-    "tag": "v2.7.15",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.15/MDDown.exe",
+    "version": "2.7.16",
+    "tag": "v2.7.16",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.16/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "0E3ED64C47F1A0E2559C4160326F2149FF2AE3B6C92FA00D2CDB085C5F8659B3",
-    "file_size": 89376902,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.15/MD_Down_v2.7.15.zip",
-    "zip_asset": "MD_Down_v2.7.15.zip",
-    "zip_sha256": "2E37AE9070C8A395CE82EE46935F3B0DB268F4B02660C385CD15D00EEBE971B6",
-    "zip_file_size": 88718336,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.15 (Sửa triệt để lỗi 'Không bắt được phiên API' khi tải Phim ngắn TikTok có bật Proxy)\n- Nâng cấp luồng lấy phiên API Cấp 2 lên 4 tầng dự phòng bất bại: ưu tiên bắt /drama/user/drama_list -> /post/item_list -> bất kỳ request /api/ nào trên TikTok -> tái sử dụng api_seed_url đã lưu từ Quét Cấp 1 & Fallback Query chuẩn tự tạo ngay trong trình duyệt (không bao giờ bỏ cuộc sớm chỉ vì Proxy chậm hay vùng IP không hiện tab Phim ngắn)\n- Bổ sung Fallback gọi trực tiếp /api/drama/user/drama_list/ theo secUid cho cả Cấp 1; tăng thời gian chờ linh hoạt cho Proxy chậm (thoát ngay lập tức khi bắt được API); bấm tab hỗ trợ cả tiếng Việt & tiếng Anh (Phim ngắn / Series / Short Drama / Drama) kèm cuộn đánh thức JS\n- Tự động xoay vòng Failover Proxy ở cả Cấp 1, Cấp 2 và làm mới link CDN 403: nếu 1 Proxy bị TikTok chặn trang web hoặc lỗi kết nối, tự động phạt cooldown và xoay sang tới 3 Proxy sạch khác; nếu tất cả Proxy thử đều bị TikTok chặn trang web HTML, tự động chuyển sang lấy danh sách tập trực tiếp (vẫn giữ nguyên toàn bộ dàn Proxy để tải video MP4 đa luồng!)\n- Cải thiện hộp thông báo kết thúc: báo rõ lý do cảnh báo nếu bước quét tập gặp lỗi thay vì hiển thị gây hiểu nhầm '0 lỗi'\n- Giữ trọn toàn bộ PowerShell OTA Engine v2 (tự cập nhật 1 chạm từ v2.7.14 trở đi) và Tab chuyên biệt Phim ngắn TikTok cuốn chiếu 64 luồng + Đa Proxy xoay vòng",
+    "sha256": "9F60BE6CCEFAAA9E66A9C5861AB22021791D702B5C6128D2C14D3258518344F6",
+    "file_size": 89377141,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.16/MD_Down_v2.7.16.zip",
+    "zip_asset": "MD_Down_v2.7.16.zip",
+    "zip_sha256": "D33C2B9681BB7DC06C78AA679045CF108F362502146038E73A96908AF8B913F1",
+    "zip_file_size": 88718575,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.16 (Hoàn thiện 100% Tự động cập nhật 1 chạm PowerShell OTA Engine v2 & Tải Phim ngắn TikTok có Proxy)\n- Sửa tận gốc lỗi 'Failed to load Python DLL ...\\_MEI...\\python314.DLL' khi tự mở lại ứng dụng sau cập nhật trên PyInstaller 6.x: lọc sạch toàn bộ biến môi trường nội bộ PyInstaller 5 & 6 (_PYI_APPLICATION_HOME_DIR, _PYI_PARENT_PROCESS_LEVEL, _PYI_ARCHIVE_FILE, _PYI_SPLASH_IPC, _MEI*, PYTHON*, TCL/TK) ở cả Python và PowerShell trước khi khởi chạy bản mới\n- Luôn ưu tiên PowerShell OTA Engine v2 trên Windows (bỏ qua hoàn toàn file MDDown_Updater.exe cổ từ v2.6.x còn sót trong thư mục cũ của khách), chờ thoát đủ GUI con + Bootloader cha, thay thế nguyên tử Atomic Swap (.old) + 15 lần thử lại, xác minh SHA256 hậu ghi và tự Rollback + mở lại bản cũ khi gặp sự cố\n- Giữ trọn toàn bộ nâng cấp v2.7.15: sửa triệt để lỗi 'Không bắt được phiên API' khi tải Phim ngắn TikTok có bật nhiều Proxy (4 tầng lấy phiên API + Fallback Query chuẩn Cấp 1 & Cấp 2 + tự xoay vòng Failover tới 3 Proxy sạch + dự phòng lấy danh sách tập trực tiếp vẫn giữ nguyên dàn Proxy tải MP4 đa luồng)",
     "release_notes": [
-        "Sửa triệt để lỗi 'Không bắt được phiên API của kênh' khiến không tải được Phim ngắn TikTok khi bật nhiều Proxy",
-        "Cơ chế lấy phiên API 4 tầng (lưu api_seed_url từ Cấp 1 + bắt mọi /api/ TikTok + Fallback Query chuẩn cho cả Cấp 1 & Cấp 2), hỗ trợ Proxy chậm & vùng IP không hiện tab Phim ngắn",
-        "Tự động xoay vòng Failover tới 3 Proxy sạch khi Proxy bị TikTok chặn trang web hoặc lỗi mạng; tự dự phòng lấy danh sách tập trực tiếp trong khi vẫn giữ trọn dàn Proxy cho bước tải MP4 đa luồng",
-        "Cải thiện chống lỗi CDN 403 khi dùng Proxy (thử đổi Proxy khác trước khi làm mới link CDN) và hiển thị cảnh báo lỗi rõ ràng thay vì 'Hoàn tất 0 lỗi'",
-        "Giữ trọn PowerShell OTA Engine v2 tự cập nhật 1 chạm (khách đang ở v2.7.14 chỉ cần bấm 1 nút là tự lên v2.7.15 trong ~5 giây)"
+        "Sửa triệt để lỗi 'Failed to load Python DLL ..._MEI...python314.DLL' khi tự mở lại sau cập nhật: lọc sạch 100% biến môi trường nội bộ PyInstaller 6.x (_PYI_APPLICATION_HOME_DIR, _PYI_PARENT_PROCESS_LEVEL, _PYI_ARCHIVE_FILE, _MEI*)",
+        "Tự động cập nhật 1 chạm bất bại trên mọi thư mục: bỏ qua hoàn toàn file MDDown_Updater.exe bản cổ từ v2.6.x, chờ Bootloader cha, thay thế nguyên tử (.old) + xác minh SHA256 hậu ghi + tự Rollback",
+        "Sửa dứt điểm lỗi 'Không bắt được phiên API của kênh' khi tải Phim ngắn TikTok có bật nhiều Proxy (cơ chế lấy phiên API 4 tầng + Fallback Query chuẩn Cấp 1 & Cấp 2)",
+        "Tự động xoay vòng Failover tới 3 Proxy sạch khi Proxy bị TikTok chặn trang web; tự dự phòng lấy danh sách tập trực tiếp trong khi vẫn giữ trọn dàn Proxy cho bước tải MP4 đa luồng",
+        "Giữ trọn Tab chuyên biệt Phim ngắn TikTok 2 cấp cuốn chiếu 64 luồng + Tab Quản lý Proxy kiểm tra kết nối 20 luồng"
     ],
     "release_date": "2026-12-05"
 }
