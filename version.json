@@ -1,24 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.11",
-    "tag": "v2.7.11",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.11/MDDown.exe",
+    "version": "2.7.12",
+    "tag": "v2.7.12",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.12/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "7B9E055D5D896F76BC610EF367BF02FF5B195154489D9D6C43CD40232692A33B",
-    "file_size": 89253161,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.11/MD_Down_v2.7.11.zip",
-    "zip_asset": "MD_Down_v2.7.11.zip",
-    "zip_sha256": "3CDA24838156DA9FF30625BBCBF0662A81F0F11E0BAD689C7788465DBDF2C28A",
-    "zip_file_size": 88595813,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.11 (Quét trọn bộ 100% Kênh Phim Ngắn · Siêu nhẹ · Mượt mà · Ổn định)\n- Đột phá quét trọn bộ kênh Phim ngắn (Short Drama) & kênh dài hàng nghìn tập: tích hợp phân trang trực tiếp /api/post/item_list/ tự ký X-Bogus/X-Gnarly/X-Dynosaur trong trình duyệt (~30 tập/giây, đẩy live từng lô 35 tập, không nghẽn DOM; kiểm chứng quét đủ 4.425/4.425 tập trên @cubetv_storytime)\n- Diệt tận gốc lỗi cắt sớm quét thiếu video: loại bỏ hoàn toàn /api/repost/item_list/ (has_more_false giả), chỉ nhận hasMore=false khi statusCode==0 & đúng secUid kênh đích, đọc đúng videoCount trong webapp.user-detail, sửa bấm tab Video chuẩn data-e2e='videos-tab' và mở rộng LINK_PATTERNS cho TikTok /photo/ & Facebook /reels/, /videos/<slug>/<id>, /watch?v=\n- Khắc phục triệt để giật lag khi mở app & kéo di chuyển cửa sổ: giảm 70% Win32 HWND lúc mở (805 -> 243 widget), giảm 75% CTkCanvas (244 -> 62), kéo di chuyển mượt ~5ms và 0% CPU khi để yên\n- Lazy-load 3 tab phụ & màn hình khóa, FlatFrame/FlatLabel siêu nhẹ, fast-path CustomTkinter (bỏ update_idletasks đệ quy), cache Ed25519 (nhanh hơn >2.000 lần), lazy-import yt_dlp/curl_cffi\n- Chống rò rỉ RAM/widget 100% trên cả 5/5 loại hộp thoại (dọn ScalingTracker & CTkScrollableFrame.bind_all khi destroy) và chuẩn hóa 100% thread-safety (kể cả scan_worker)\n- Vá chống URL/HTML spoof đa nền tảng, chuẩn hóa xuất Excel/CSV (bảo toàn số 0, lọc NaN/Inf & ký tự XML) và giảm dung lượng MDDown.exe xuống ~89 MB (-22,7% nhờ gỡ pandas/numpy thừa)",
+    "sha256": "8AF25B3F1893B7CEB08CBC80A0FB52A7BE36CFDE6349C280BE0559328650EDAF",
+    "file_size": 89279841,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.12/MD_Down_v2.7.12.zip",
+    "zip_asset": "MD_Down_v2.7.12.zip",
+    "zip_sha256": "551BB0D44EB16A043FD747522EF8F53084CC3257037F7AAC42E3ECCF831AEAF4",
+    "zip_file_size": 88621317,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.12 (Hệ thống Đa Proxy Xoay Vòng Đa Luồng & Tab Quản lý Proxy)\n- Thêm Tab riêng '🌐 Quản lý Proxy' (lazy-load giữ nguyên hiệu năng siêu nhẹ ~248 widget khi mở app, 0/5 module nặng): cho phép dán không giới hạn số lượng Proxy hoặc nhập từ file .txt, tự động chuẩn hóa & lọc trùng mọi định dạng (ip:port, ip:port:user:pass, user:pass@ip:port, http/https/socks4/socks5 kể cả mật khẩu chứa ký tự đặc biệt @/#/:)\n- Tích hợp công cụ Kiểm tra kết nối Proxy đa luồng (tối đa 20 luồng song song): đo độ trễ (ms), hiển thị IP ra ngoài thực tế, kiểm tra khả năng truy cập TikTok (phát hiện IP bị chặn 403), tự động ẩn mật khẩu trên bảng giám sát, sắp xếp nhanh nhất lên đầu và xóa hàng loạt Proxy chết chỉ với 1 bấm\n- Nâng cấp ProxyPool xoay vòng thực chiến cho Quét & Tải đa luồng (lên tới 64 luồng tải / 32 luồng quét): hỗ trợ 2 chế độ phân bổ Round-Robin (xoay vòng đều) và Least-Busy (ưu tiên Proxy đang ít luồng chạy nhất), tự động bỏ qua Proxy đã biết chết, tự phạt nghỉ cooldown khi gặp 429/lỗi mạng và failover ngay sang Proxy khỏe kế tiếp trên mọi nhánh (direct_url, yt-dlp, TikWM, Playwright)\n- Bảng giám sát hoạt động trực tiếp theo thời gian thực (số lượt dùng, thành công/lỗi, số luồng đang chạy, thời gian nghỉ 429) cùng huy hiệu Proxy bấm mở nhanh ngay tại tab Quét & Tải\n- Giữ trọn toàn bộ tối ưu bản v2.7.11 (quét đủ 100% kênh Phim ngắn qua API tự ký, kéo di chuyển mượt ~5ms, 0% CPU rảnh, 0 leak widget)",
     "release_notes": [
-        "Đột phá quét trọn bộ 100% kênh Phim ngắn & kênh dài hàng nghìn tập qua API tự ký (~30 tập/giây, 0 nghẽn DOM, kiểm chứng đủ 4.425/4.425 tập)",
-        "Diệt tận gốc lỗi quét thiếu video (loại bỏ /api/repost/item_list/ giả, chống đọc nhầm videoCount & sửa bấm tab Video chuẩn)",
-        "Kéo di chuyển cửa sổ mượt ~5ms (giảm đỉnh khựng 9 lần), 0% CPU khi rảnh, giảm 70% Win32 widget lúc mở app",
-        "Tăng tốc khởi động >2 lần (lazy-load 3 tab phụ, cache Ed25519, lazy-import yt_dlp/curl_cffi)",
-        "Chống rò rỉ RAM/CTkToplevel 100% trên cả 5/5 loại hộp thoại và chuẩn hóa thread-safety toàn app",
-        "Chuẩn hóa xuất Excel/CSV (giữ số 0, lọc NaN/Inf), chống URL spoof đa nền tảng & giảm dung lượng MDDown.exe xuống ~89 MB (-22,7%)"
+        "Thêm Tab riêng '🌐 Quản lý Proxy' (lazy-load): dán không giới hạn Proxy hoặc nhập file .txt, tự động chuẩn hóa & lọc trùng mọi định dạng HTTP/HTTPS/SOCKS4/SOCKS5",
+        "Kiểm tra kết nối Proxy đa luồng (tới 20 luồng): lấy IP ra ngoài, đo độ trễ ms, kiểm tra kết nối TikTok, sắp xếp nhanh nhất & xóa Proxy chết trong 1 bấm",
+        "Nâng cấp ProxyPool xoay vòng đa luồng thực chiến (Round-Robin & Least-Busy): tự phạt nghỉ 429 và failover tức thì sang Proxy khác trên mọi nhánh tải/quét",
+        "Giám sát trực tiếp hoạt động từng Proxy (lượt dùng, thành công/lỗi, luồng đang chạy, thời gian nghỉ 429) và huy hiệu Proxy bấm nhanh ở tab Quét & Tải",
+        "Giữ nguyên độ nhẹ & mượt (~248 widget khi khởi động, 0/5 module nặng, kéo cửa sổ ~5-7ms, 0 rò rỉ widget)"
     ],
-    "release_date": "2026-12-04"
+    "release_date": "2026-12-05"
 }
