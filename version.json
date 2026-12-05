@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.14",
-    "tag": "v2.7.14",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.14/MDDown.exe",
+    "version": "2.7.15",
+    "tag": "v2.7.15",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.15/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "1892429A69CB5A6A981C3BA6A1477178298758D1076AA6256DF77D63A699D853",
-    "file_size": 89370784,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.14/MD_Down_v2.7.14.zip",
-    "zip_asset": "MD_Down_v2.7.14.zip",
-    "zip_sha256": "E1E52C91F193E692CE2F5EC332B7133DB46F2F81E69C778A399A4222378BB50A",
-    "zip_file_size": 88713219,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.14 (Sửa triệt để lỗi tự động cập nhật — PowerShell OTA Engine v2)\n- Sửa tận gốc lỗi 'The process cannot access the file MDDown.exe because it is being used by another process' trên bản OneFile: chờ thoát hoàn toàn cả tiến trình GUI con lẫn PyInstaller Bootloader cha đang dọn _MEI..., kết hợp kiểm tra nhả khóa hệ điều hành/Windows Defender trước khi ghi\n- Nâng cấp cơ chế thay thế nguyên tử Atomic Swap (.old) kèm thử lại 15 lần và xác minh SHA256 hậu ghi; tự động khôi phục (Rollback) và mở lại phiên bản cũ nếu có sự cố hoặc bản mới khởi chạy bất thường\n- Hỗ trợ đầy đủ đường dẫn tiếng Việt, khoảng trắng, ký tự ngoặc vuông [...] và tên file thực thi tùy chỉnh (VD: MDDown (1).exe); chuyển script OTA tạm vào %TEMP% để giữ thư mục cài đặt sạch 100%\n- Kiểm tra trước quyền ghi thư mục cài đặt (cảnh báo rõ nếu chạy trong Program Files), thoát tiến trình con tức thì bằng os._exit(0) sau khi lưu cấu hình, chống cache CDN GitHub khi kiểm tra bản mới, tự thử lại khi tải rớt mạng và phát hiện tải thiếu byte theo Content-Length\n- Giữ trọn toàn bộ tính năng v2.7.13 (Tab chuyên biệt Phim ngắn TikTok 2 cấp, quét song song & tải cuốn chiếu 64 luồng + Đa Proxy xoay vòng + Auto-Refresh 403)",
+    "sha256": "27E4687C35C7A0ACB78C771154582D66DA7F91F002945731AA0C598242299D9C",
+    "file_size": 89377175,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.15/MD_Down_v2.7.15.zip",
+    "zip_asset": "MD_Down_v2.7.15.zip",
+    "zip_sha256": "4DCDDED17511B7AA046404BED493CDD5AD8622AC643AA16941A6EFA7D88F0213",
+    "zip_file_size": 88718641,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.15 (Sửa triệt để lỗi 'Không bắt được phiên API' khi tải Phim ngắn TikTok có bật Proxy)\n- Nâng cấp luồng lấy phiên API Cấp 2 lên 4 tầng dự phòng bất bại: ưu tiên bắt /drama/user/drama_list -> /post/item_list -> bất kỳ request /api/ nào trên TikTok -> tái sử dụng api_seed_url đã lưu từ Quét Cấp 1 & Fallback Query chuẩn tự tạo ngay trong trình duyệt (không bao giờ bỏ cuộc sớm chỉ vì Proxy chậm hay vùng IP không hiện tab Phim ngắn)\n- Bổ sung Fallback gọi trực tiếp /api/drama/user/drama_list/ theo secUid cho cả Cấp 1; tăng thời gian chờ linh hoạt cho Proxy chậm (thoát ngay lập tức khi bắt được API); bấm tab hỗ trợ cả tiếng Việt & tiếng Anh (Phim ngắn / Series / Short Drama / Drama) kèm cuộn đánh thức JS\n- Tự động xoay vòng Failover Proxy ở cả Cấp 1, Cấp 2 và làm mới link CDN 403: nếu 1 Proxy bị TikTok chặn trang web hoặc lỗi kết nối, tự động phạt cooldown và xoay sang tới 3 Proxy sạch khác; nếu tất cả Proxy thử đều bị TikTok chặn trang web HTML, tự động chuyển sang lấy danh sách tập trực tiếp (vẫn giữ nguyên toàn bộ dàn Proxy để tải video MP4 đa luồng!)\n- Cải thiện hộp thông báo kết thúc: báo rõ lý do cảnh báo nếu bước quét tập gặp lỗi thay vì hiển thị gây hiểu nhầm '0 lỗi'\n- Giữ trọn toàn bộ PowerShell OTA Engine v2 (tự cập nhật 1 chạm từ v2.7.14 trở đi) và Tab chuyên biệt Phim ngắn TikTok cuốn chiếu 64 luồng + Đa Proxy xoay vòng",
     "release_notes": [
-        "Sửa triệt để lỗi khách không tự động cập nhật được (PowerShell OTA Engine v2): chờ thoát đủ cả tiến trình GUI con lẫn PyInstaller Bootloader cha, loại bỏ hoàn toàn lỗi khóa tệp MDDown.exe",
-        "Thay thế nguyên tử Atomic Swap (.old) kèm thử lại 15 lần, xác minh SHA256 sau ghi, tự động kiểm tra ổn định khởi chạy bản mới và tự Rollback + mở lại bản cũ nếu gặp sự cố",
-        "Hỗ trợ chuẩn xác đường dẫn tiếng Việt/ngoặc vuông [...] và trường hợp khách đổi tên file (VD: MDDown (1).exe); tự dọn sạch tệp tạm trong %TEMP%",
-        "Tăng độ bền tải cập nhật: chống cache CDN GitHub, tự thử lại khi mạng chập chờn, phát hiện tải thiếu byte theo Content-Length và cảnh báo sớm khi thiếu quyền ghi thư mục",
-        "Giữ trọn toàn bộ tính năng v2.7.13 (Mục riêng Phim ngắn TikTok 2 cấp cuốn chiếu 64 luồng + Đa Proxy xoay vòng + Tab Quản lý Proxy)"
+        "Sửa triệt để lỗi 'Không bắt được phiên API của kênh' khiến không tải được Phim ngắn TikTok khi bật nhiều Proxy",
+        "Cơ chế lấy phiên API 4 tầng (lưu api_seed_url từ Cấp 1 + bắt mọi /api/ TikTok + Fallback Query chuẩn cho cả Cấp 1 & Cấp 2), hỗ trợ Proxy chậm & vùng IP không hiện tab Phim ngắn",
+        "Tự động xoay vòng Failover tới 3 Proxy sạch khi Proxy bị TikTok chặn trang web hoặc lỗi mạng; tự dự phòng lấy danh sách tập trực tiếp trong khi vẫn giữ trọn dàn Proxy cho bước tải MP4 đa luồng",
+        "Cải thiện chống lỗi CDN 403 khi dùng Proxy (thử đổi Proxy khác trước khi làm mới link CDN) và hiển thị cảnh báo lỗi rõ ràng thay vì 'Hoàn tất 0 lỗi'",
+        "Giữ trọn PowerShell OTA Engine v2 tự cập nhật 1 chạm (khách đang ở v2.7.14 chỉ cần bấm 1 nút là tự lên v2.7.15 trong ~5 giây)"
     ],
     "release_date": "2026-12-05"
 }
