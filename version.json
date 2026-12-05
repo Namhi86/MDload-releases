@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.13",
-    "tag": "v2.7.13",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.13/MDDown.exe",
+    "version": "2.7.14",
+    "tag": "v2.7.14",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.14/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "7EE85112D1E36D325FA9BBD882196D44FA89E845826FC995F98812D3A1D76F2B",
-    "file_size": 89364763,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.13/MD_Down_v2.7.13.zip",
-    "zip_asset": "MD_Down_v2.7.13.zip",
-    "zip_sha256": "5301E8E2A30FC8F686AAD071A406DE5BF578F606BB201F268AC2452C62D23C83",
-    "zip_file_size": 88706869,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.13 (Mục chuyên biệt Phim ngắn TikTok — Quét 2 cấp thông minh & Tải cuốn chiếu Pipeline Streaming)\n- Thêm Tab riêng '🎬 Phim ngắn TikTok' (lazy-load, tách bạch 100% với tab Quét & Tải): chỉ lấy dữ liệu từ mục Phim ngắn (/api/drama/user/drama_list/ & /api/drama/episode/item_list/), lọc chặt secUid + dramaID, chặn Highlight/FreeIntro/EpisodeNumber<=0 -> 0% tải nhầm video thường trên kênh; hỗ trợ nhập nhiều kênh cùng lúc, link rút gọn vt/vm.tiktok.com & @username\n- Luồng Quét & Tải tốc độ cao chuẩn công nghiệp: Cấp 1 quét đa luồng danh sách Bộ phim (~4-13s/kênh); Cấp 2 quét song song 3 bộ phim/lần trong cùng trình duyệt; nút 'Tải trọn bộ' chạy cuốn chiếu Pipeline Streaming (quét xong bộ #1 sau ~3s là tải ngay song song tới 64 luồng + Đa Proxy xoay vòng + HTTP Keep-Alive, không phải chờ quét xong hàng nghìn tập)\n- Bảo đảm tải 100% không sót: tự động Auto-Refresh link CDN theo drama_id khi gặp HTTP 403/hết hạn (không phạt oan Proxy); lưu đủ mirror UrlList; cảnh báo ngay nếu chưa đăng nhập TikTok; tách mã định danh #xxxx khi 2 bộ trùng hệt tên; cache archive RAM gộp cả file gốc & thư mục kênh + chống tải đúp; bỏ ngủ delay cho tập skip/fail\n- Lưu gọn chung trong 1 thư mục kênh (TikTok/<Kênh>/[Tên phim] Tập XX.mp4) đúng thứ tự từ Tập 01 đến Tập cuối; bảng 6.769+ tập siêu mượt O(1) (nhanh hơn 36-110x, detach/move, debounce 200ms), đồng bộ chặt Lọc <-> Tích chọn (0 tải nhầm dòng ẩn), chỉnh nhanh Luồng tải (1-64) ngay trên tab, Chọn khoảng tập (Từ-Đến), Bỏ đã tải, Tải lại tập lỗi, Menu chuột phải 2 bảng, và sửa triệt để bug đồng bộ Settings giữa Tab Cài đặt <-> Tab Chính",
+    "sha256": "1892429A69CB5A6A981C3BA6A1477178298758D1076AA6256DF77D63A699D853",
+    "file_size": 89370784,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.14/MD_Down_v2.7.14.zip",
+    "zip_asset": "MD_Down_v2.7.14.zip",
+    "zip_sha256": "E1E52C91F193E692CE2F5EC332B7133DB46F2F81E69C778A399A4222378BB50A",
+    "zip_file_size": 88713219,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.14 (Sửa triệt để lỗi tự động cập nhật — PowerShell OTA Engine v2)\n- Sửa tận gốc lỗi 'The process cannot access the file MDDown.exe because it is being used by another process' trên bản OneFile: chờ thoát hoàn toàn cả tiến trình GUI con lẫn PyInstaller Bootloader cha đang dọn _MEI..., kết hợp kiểm tra nhả khóa hệ điều hành/Windows Defender trước khi ghi\n- Nâng cấp cơ chế thay thế nguyên tử Atomic Swap (.old) kèm thử lại 15 lần và xác minh SHA256 hậu ghi; tự động khôi phục (Rollback) và mở lại phiên bản cũ nếu có sự cố hoặc bản mới khởi chạy bất thường\n- Hỗ trợ đầy đủ đường dẫn tiếng Việt, khoảng trắng, ký tự ngoặc vuông [...] và tên file thực thi tùy chỉnh (VD: MDDown (1).exe); chuyển script OTA tạm vào %TEMP% để giữ thư mục cài đặt sạch 100%\n- Kiểm tra trước quyền ghi thư mục cài đặt (cảnh báo rõ nếu chạy trong Program Files), thoát tiến trình con tức thì bằng os._exit(0) sau khi lưu cấu hình, chống cache CDN GitHub khi kiểm tra bản mới, tự thử lại khi tải rớt mạng và phát hiện tải thiếu byte theo Content-Length\n- Giữ trọn toàn bộ tính năng v2.7.13 (Tab chuyên biệt Phim ngắn TikTok 2 cấp, quét song song & tải cuốn chiếu 64 luồng + Đa Proxy xoay vòng + Auto-Refresh 403)",
     "release_notes": [
-        "Thêm mục riêng '🎬 Phim ngắn TikTok' (tách bạch 100% với tab Quét & Tải): chỉ quét & tải video mục Phim ngắn, 0% tải nhầm video thường, hỗ trợ link rút gọn vt/vm.tiktok.com và nhiều kênh cùng lúc",
-        "Quét 2 cấp thông minh: Cấp 1 quét nhanh danh sách Bộ phim (Tên phim, Số tập, Lượt xem) để lọc/sắp xếp & chọn bộ; Cấp 2 quét song song 3 bộ/lần & Tải trọn bộ cuốn chiếu Pipeline Streaming (tải ngay sau ~3s, tới 64 luồng + Đa Proxy + Keep-Alive)",
-        "Tải 100% không sót: tự động Auto-Refresh link CDN Phim ngắn khi hết hạn 403 (không phạt oan Proxy), cảnh báo ngay khi thiếu đăng nhập TikTok, tách mã #xxxx khi 2 bộ trùng hệt tên, lưu gọn TikTok/<Kênh>/[Tên phim] Tập XX.mp4",
-        "Giao diện 6.769+ tập siêu mượt O(1) (nhanh hơn 36-110x), đồng bộ chặt Lọc <-> Tích chọn, đầy đủ công cụ: chỉnh Luồng tải (1-64) tại chỗ, Chọn khoảng (Từ-Đến), Bỏ đã tải, Tải lại tập lỗi, Menu chuột phải cả 2 bảng",
-        "Sửa triệt để bug đồng bộ Tab Cài đặt <-> Tab Chính, đồng nhất style NN.Treeview 30px, giữ nguyên khởi động siêu nhẹ ~252 widget / 0 leak"
+        "Sửa triệt để lỗi khách không tự động cập nhật được (PowerShell OTA Engine v2): chờ thoát đủ cả tiến trình GUI con lẫn PyInstaller Bootloader cha, loại bỏ hoàn toàn lỗi khóa tệp MDDown.exe",
+        "Thay thế nguyên tử Atomic Swap (.old) kèm thử lại 15 lần, xác minh SHA256 sau ghi, tự động kiểm tra ổn định khởi chạy bản mới và tự Rollback + mở lại bản cũ nếu gặp sự cố",
+        "Hỗ trợ chuẩn xác đường dẫn tiếng Việt/ngoặc vuông [...] và trường hợp khách đổi tên file (VD: MDDown (1).exe); tự dọn sạch tệp tạm trong %TEMP%",
+        "Tăng độ bền tải cập nhật: chống cache CDN GitHub, tự thử lại khi mạng chập chờn, phát hiện tải thiếu byte theo Content-Length và cảnh báo sớm khi thiếu quyền ghi thư mục",
+        "Giữ trọn toàn bộ tính năng v2.7.13 (Mục riêng Phim ngắn TikTok 2 cấp cuốn chiếu 64 luồng + Đa Proxy xoay vòng + Tab Quản lý Proxy)"
     ],
     "release_date": "2026-12-05"
 }
