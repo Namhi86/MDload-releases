@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.12",
-    "tag": "v2.7.12",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.12/MDDown.exe",
+    "version": "2.7.13",
+    "tag": "v2.7.13",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.13/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "8AF25B3F1893B7CEB08CBC80A0FB52A7BE36CFDE6349C280BE0559328650EDAF",
-    "file_size": 89279841,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.12/MD_Down_v2.7.12.zip",
-    "zip_asset": "MD_Down_v2.7.12.zip",
-    "zip_sha256": "551BB0D44EB16A043FD747522EF8F53084CC3257037F7AAC42E3ECCF831AEAF4",
-    "zip_file_size": 88621317,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.12 (Hệ thống Đa Proxy Xoay Vòng Đa Luồng & Tab Quản lý Proxy)\n- Thêm Tab riêng '🌐 Quản lý Proxy' (lazy-load giữ nguyên hiệu năng siêu nhẹ ~248 widget khi mở app, 0/5 module nặng): cho phép dán không giới hạn số lượng Proxy hoặc nhập từ file .txt, tự động chuẩn hóa & lọc trùng mọi định dạng (ip:port, ip:port:user:pass, user:pass@ip:port, http/https/socks4/socks5 kể cả mật khẩu chứa ký tự đặc biệt @/#/:)\n- Tích hợp công cụ Kiểm tra kết nối Proxy đa luồng (tối đa 20 luồng song song): đo độ trễ (ms), hiển thị IP ra ngoài thực tế, kiểm tra khả năng truy cập TikTok (phát hiện IP bị chặn 403), tự động ẩn mật khẩu trên bảng giám sát, sắp xếp nhanh nhất lên đầu và xóa hàng loạt Proxy chết chỉ với 1 bấm\n- Nâng cấp ProxyPool xoay vòng thực chiến cho Quét & Tải đa luồng (lên tới 64 luồng tải / 32 luồng quét): hỗ trợ 2 chế độ phân bổ Round-Robin (xoay vòng đều) và Least-Busy (ưu tiên Proxy đang ít luồng chạy nhất), tự động bỏ qua Proxy đã biết chết, tự phạt nghỉ cooldown khi gặp 429/lỗi mạng và failover ngay sang Proxy khỏe kế tiếp trên mọi nhánh (direct_url, yt-dlp, TikWM, Playwright)\n- Bảng giám sát hoạt động trực tiếp theo thời gian thực (số lượt dùng, thành công/lỗi, số luồng đang chạy, thời gian nghỉ 429) cùng huy hiệu Proxy bấm mở nhanh ngay tại tab Quét & Tải\n- Giữ trọn toàn bộ tối ưu bản v2.7.11 (quét đủ 100% kênh Phim ngắn qua API tự ký, kéo di chuyển mượt ~5ms, 0% CPU rảnh, 0 leak widget)",
+    "sha256": "7EE85112D1E36D325FA9BBD882196D44FA89E845826FC995F98812D3A1D76F2B",
+    "file_size": 89364763,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.13/MD_Down_v2.7.13.zip",
+    "zip_asset": "MD_Down_v2.7.13.zip",
+    "zip_sha256": "5301E8E2A30FC8F686AAD071A406DE5BF578F606BB201F268AC2452C62D23C83",
+    "zip_file_size": 88706869,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.13 (Mục chuyên biệt Phim ngắn TikTok — Quét 2 cấp thông minh & Tải cuốn chiếu Pipeline Streaming)\n- Thêm Tab riêng '🎬 Phim ngắn TikTok' (lazy-load, tách bạch 100% với tab Quét & Tải): chỉ lấy dữ liệu từ mục Phim ngắn (/api/drama/user/drama_list/ & /api/drama/episode/item_list/), lọc chặt secUid + dramaID, chặn Highlight/FreeIntro/EpisodeNumber<=0 -> 0% tải nhầm video thường trên kênh; hỗ trợ nhập nhiều kênh cùng lúc, link rút gọn vt/vm.tiktok.com & @username\n- Luồng Quét & Tải tốc độ cao chuẩn công nghiệp: Cấp 1 quét đa luồng danh sách Bộ phim (~4-13s/kênh); Cấp 2 quét song song 3 bộ phim/lần trong cùng trình duyệt; nút 'Tải trọn bộ' chạy cuốn chiếu Pipeline Streaming (quét xong bộ #1 sau ~3s là tải ngay song song tới 64 luồng + Đa Proxy xoay vòng + HTTP Keep-Alive, không phải chờ quét xong hàng nghìn tập)\n- Bảo đảm tải 100% không sót: tự động Auto-Refresh link CDN theo drama_id khi gặp HTTP 403/hết hạn (không phạt oan Proxy); lưu đủ mirror UrlList; cảnh báo ngay nếu chưa đăng nhập TikTok; tách mã định danh #xxxx khi 2 bộ trùng hệt tên; cache archive RAM gộp cả file gốc & thư mục kênh + chống tải đúp; bỏ ngủ delay cho tập skip/fail\n- Lưu gọn chung trong 1 thư mục kênh (TikTok/<Kênh>/[Tên phim] Tập XX.mp4) đúng thứ tự từ Tập 01 đến Tập cuối; bảng 6.769+ tập siêu mượt O(1) (nhanh hơn 36-110x, detach/move, debounce 200ms), đồng bộ chặt Lọc <-> Tích chọn (0 tải nhầm dòng ẩn), chỉnh nhanh Luồng tải (1-64) ngay trên tab, Chọn khoảng tập (Từ-Đến), Bỏ đã tải, Tải lại tập lỗi, Menu chuột phải 2 bảng, và sửa triệt để bug đồng bộ Settings giữa Tab Cài đặt <-> Tab Chính",
     "release_notes": [
-        "Thêm Tab riêng '🌐 Quản lý Proxy' (lazy-load): dán không giới hạn Proxy hoặc nhập file .txt, tự động chuẩn hóa & lọc trùng mọi định dạng HTTP/HTTPS/SOCKS4/SOCKS5",
-        "Kiểm tra kết nối Proxy đa luồng (tới 20 luồng): lấy IP ra ngoài, đo độ trễ ms, kiểm tra kết nối TikTok, sắp xếp nhanh nhất & xóa Proxy chết trong 1 bấm",
-        "Nâng cấp ProxyPool xoay vòng đa luồng thực chiến (Round-Robin & Least-Busy): tự phạt nghỉ 429 và failover tức thì sang Proxy khác trên mọi nhánh tải/quét",
-        "Giám sát trực tiếp hoạt động từng Proxy (lượt dùng, thành công/lỗi, luồng đang chạy, thời gian nghỉ 429) và huy hiệu Proxy bấm nhanh ở tab Quét & Tải",
-        "Giữ nguyên độ nhẹ & mượt (~248 widget khi khởi động, 0/5 module nặng, kéo cửa sổ ~5-7ms, 0 rò rỉ widget)"
+        "Thêm mục riêng '🎬 Phim ngắn TikTok' (tách bạch 100% với tab Quét & Tải): chỉ quét & tải video mục Phim ngắn, 0% tải nhầm video thường, hỗ trợ link rút gọn vt/vm.tiktok.com và nhiều kênh cùng lúc",
+        "Quét 2 cấp thông minh: Cấp 1 quét nhanh danh sách Bộ phim (Tên phim, Số tập, Lượt xem) để lọc/sắp xếp & chọn bộ; Cấp 2 quét song song 3 bộ/lần & Tải trọn bộ cuốn chiếu Pipeline Streaming (tải ngay sau ~3s, tới 64 luồng + Đa Proxy + Keep-Alive)",
+        "Tải 100% không sót: tự động Auto-Refresh link CDN Phim ngắn khi hết hạn 403 (không phạt oan Proxy), cảnh báo ngay khi thiếu đăng nhập TikTok, tách mã #xxxx khi 2 bộ trùng hệt tên, lưu gọn TikTok/<Kênh>/[Tên phim] Tập XX.mp4",
+        "Giao diện 6.769+ tập siêu mượt O(1) (nhanh hơn 36-110x), đồng bộ chặt Lọc <-> Tích chọn, đầy đủ công cụ: chỉnh Luồng tải (1-64) tại chỗ, Chọn khoảng (Từ-Đến), Bỏ đã tải, Tải lại tập lỗi, Menu chuột phải cả 2 bảng",
+        "Sửa triệt để bug đồng bộ Tab Cài đặt <-> Tab Chính, đồng nhất style NN.Treeview 30px, giữ nguyên khởi động siêu nhẹ ~252 widget / 0 leak"
     ],
     "release_date": "2026-12-05"
 }
