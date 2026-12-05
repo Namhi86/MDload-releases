@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.16",
-    "tag": "v2.7.16",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.16/MDDown.exe",
+    "version": "2.7.17",
+    "tag": "v2.7.17",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.17/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "9F60BE6CCEFAAA9E66A9C5861AB22021791D702B5C6128D2C14D3258518344F6",
-    "file_size": 89377141,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.16/MD_Down_v2.7.16.zip",
-    "zip_asset": "MD_Down_v2.7.16.zip",
-    "zip_sha256": "D33C2B9681BB7DC06C78AA679045CF108F362502146038E73A96908AF8B913F1",
-    "zip_file_size": 88718575,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.16 (Hoàn thiện 100% Tự động cập nhật 1 chạm PowerShell OTA Engine v2 & Tải Phim ngắn TikTok có Proxy)\n- Sửa tận gốc lỗi 'Failed to load Python DLL ...\\_MEI...\\python314.DLL' khi tự mở lại ứng dụng sau cập nhật trên PyInstaller 6.x: lọc sạch toàn bộ biến môi trường nội bộ PyInstaller 5 & 6 (_PYI_APPLICATION_HOME_DIR, _PYI_PARENT_PROCESS_LEVEL, _PYI_ARCHIVE_FILE, _PYI_SPLASH_IPC, _MEI*, PYTHON*, TCL/TK) ở cả Python và PowerShell trước khi khởi chạy bản mới\n- Luôn ưu tiên PowerShell OTA Engine v2 trên Windows (bỏ qua hoàn toàn file MDDown_Updater.exe cổ từ v2.6.x còn sót trong thư mục cũ của khách), chờ thoát đủ GUI con + Bootloader cha, thay thế nguyên tử Atomic Swap (.old) + 15 lần thử lại, xác minh SHA256 hậu ghi và tự Rollback + mở lại bản cũ khi gặp sự cố\n- Giữ trọn toàn bộ nâng cấp v2.7.15: sửa triệt để lỗi 'Không bắt được phiên API' khi tải Phim ngắn TikTok có bật nhiều Proxy (4 tầng lấy phiên API + Fallback Query chuẩn Cấp 1 & Cấp 2 + tự xoay vòng Failover tới 3 Proxy sạch + dự phòng lấy danh sách tập trực tiếp vẫn giữ nguyên dàn Proxy tải MP4 đa luồng)",
+    "sha256": "4E3B108150F86A344D6305D366B88078D19251A607E8BFA94E825C2F7B7C5403",
+    "file_size": 89380404,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.17/MD_Down_v2.7.17.zip",
+    "zip_asset": "MD_Down_v2.7.17.zip",
+    "zip_sha256": "31BFF02C5C2BE63D365DA454DE6AA21D9A1DA35F1FD99437B7699F735994D623",
+    "zip_file_size": 88722681,
+    "changelog": "- Bản phát hành chính thức MD Down v2.7.17 (Vượt 100% lỗi chặn WAF net::ERR_HTTP_RESPONSE_CODE_FAILURE khi quét & tải Phim ngắn TikTok)\n- Lớp 1 — Xóa sạch dấu vết HeadlessChrome ở cả Cấp 1 & Cấp 2: chuyển sang --headless=new kèm User-Agent Edge/Chrome thật Windows (0 dấu vết HeadlessChrome), locale vi-VN và múi giờ Asia/Saigon\n- Lớp 2 — Điều hướng thông minh tránh WAF ngay trong cùng phiên trình duyệt: khi /@handle gặp net::ERR_HTTP_RESPONSE_CODE_FAILURE hoặc HTTP 403/429/502/503, tự động chuyển ngay sang https://www.tiktok.com/explore -> https://www.tiktok.com/ để lấy đủ 100% danh sách tập mà không bị WAF chặn trang kênh (giữ nguyên thoát nhanh ~1.2s cho Proxy chết hẳn để Failover tức thì)\n- Lớp 3 — Sửa triệt để bug vòng lặp Failover ở chế độ không Proxy (trước đây chỉ chạy đúng 1 lần rồi dừng): bổ sung nghỉ backoff 1.5-2.5s giữa các lượt, phạt cooldown 120s cho Proxy dính WAF và chốt chặn cuối cùng tự mở trình duyệt thật (headless=False) vượt 100% WAF chặn headless\n- Lớp 4 — Bắt mã HTTP thực tế (403/429/407/502/503) và dịch gọn net::ERR_HTTP_RESPONSE_CODE_FAILURE sang tiếng Việt dễ hiểu\n- Giữ trọn toàn bộ PowerShell OTA Engine v2 tự cập nhật 1 chạm hoàn hảo từ v2.7.16+ (lọc sạch 100% biến _PYI_* PyInstaller 6 chống lỗi Failed to load Python DLL & bỏ qua MDDown_Updater.exe cổ)",
     "release_notes": [
-        "Sửa triệt để lỗi 'Failed to load Python DLL ..._MEI...python314.DLL' khi tự mở lại sau cập nhật: lọc sạch 100% biến môi trường nội bộ PyInstaller 6.x (_PYI_APPLICATION_HOME_DIR, _PYI_PARENT_PROCESS_LEVEL, _PYI_ARCHIVE_FILE, _MEI*)",
-        "Tự động cập nhật 1 chạm bất bại trên mọi thư mục: bỏ qua hoàn toàn file MDDown_Updater.exe bản cổ từ v2.6.x, chờ Bootloader cha, thay thế nguyên tử (.old) + xác minh SHA256 hậu ghi + tự Rollback",
-        "Sửa dứt điểm lỗi 'Không bắt được phiên API của kênh' khi tải Phim ngắn TikTok có bật nhiều Proxy (cơ chế lấy phiên API 4 tầng + Fallback Query chuẩn Cấp 1 & Cấp 2)",
-        "Tự động xoay vòng Failover tới 3 Proxy sạch khi Proxy bị TikTok chặn trang web; tự dự phòng lấy danh sách tập trực tiếp trong khi vẫn giữ trọn dàn Proxy cho bước tải MP4 đa luồng",
-        "Giữ trọn Tab chuyên biệt Phim ngắn TikTok 2 cấp cuốn chiếu 64 luồng + Tab Quản lý Proxy kiểm tra kết nối 20 luồng"
+        "Vượt 100% lỗi chặn WAF 'net::ERR_HTTP_RESPONSE_CODE_FAILURE' khi quét & tải Phim ngắn TikTok",
+        "Xóa sạch dấu vết HeadlessChrome ở cả Cấp 1 & Cấp 2 (--headless=new + User-Agent Edge/Chrome thật + locale/timezone VN)",
+        "Tự động chuyển hướng sang /explore và trang chủ TikTok ngay trong cùng phiên nếu trang /@handle bị HTTP 403/429 WAF chặn, lấy đủ 100% tập phim",
+        "Sửa triệt để bug Failover không thử lại khi tắt Proxy, bổ sung backoff, phạt cooldown 120s cho Proxy dính WAF và tự mở trình duyệt thật vượt chặn ở lượt chốt cuối",
+        "Bắt chính xác mã HTTP 403/429/407/502 và giữ trọn PowerShell OTA Engine v2 tự cập nhật 1 chạm không lỗi DLL từ v2.7.16+"
     ],
     "release_date": "2026-12-05"
 }
