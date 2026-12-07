@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.17",
-    "tag": "v2.7.17",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.17/MDDown.exe",
+    "version": "2.7.21",
+    "tag": "v2.7.21",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.21/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "4E3B108150F86A344D6305D366B88078D19251A607E8BFA94E825C2F7B7C5403",
-    "file_size": 89380404,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.17/MD_Down_v2.7.17.zip",
-    "zip_asset": "MD_Down_v2.7.17.zip",
-    "zip_sha256": "31BFF02C5C2BE63D365DA454DE6AA21D9A1DA35F1FD99437B7699F735994D623",
-    "zip_file_size": 88722681,
-    "changelog": "- Bản phát hành chính thức MD Down v2.7.17 (Vượt 100% lỗi chặn WAF net::ERR_HTTP_RESPONSE_CODE_FAILURE khi quét & tải Phim ngắn TikTok)\n- Lớp 1 — Xóa sạch dấu vết HeadlessChrome ở cả Cấp 1 & Cấp 2: chuyển sang --headless=new kèm User-Agent Edge/Chrome thật Windows (0 dấu vết HeadlessChrome), locale vi-VN và múi giờ Asia/Saigon\n- Lớp 2 — Điều hướng thông minh tránh WAF ngay trong cùng phiên trình duyệt: khi /@handle gặp net::ERR_HTTP_RESPONSE_CODE_FAILURE hoặc HTTP 403/429/502/503, tự động chuyển ngay sang https://www.tiktok.com/explore -> https://www.tiktok.com/ để lấy đủ 100% danh sách tập mà không bị WAF chặn trang kênh (giữ nguyên thoát nhanh ~1.2s cho Proxy chết hẳn để Failover tức thì)\n- Lớp 3 — Sửa triệt để bug vòng lặp Failover ở chế độ không Proxy (trước đây chỉ chạy đúng 1 lần rồi dừng): bổ sung nghỉ backoff 1.5-2.5s giữa các lượt, phạt cooldown 120s cho Proxy dính WAF và chốt chặn cuối cùng tự mở trình duyệt thật (headless=False) vượt 100% WAF chặn headless\n- Lớp 4 — Bắt mã HTTP thực tế (403/429/407/502/503) và dịch gọn net::ERR_HTTP_RESPONSE_CODE_FAILURE sang tiếng Việt dễ hiểu\n- Giữ trọn toàn bộ PowerShell OTA Engine v2 tự cập nhật 1 chạm hoàn hảo từ v2.7.16+ (lọc sạch 100% biến _PYI_* PyInstaller 6 chống lỗi Failed to load Python DLL & bỏ qua MDDown_Updater.exe cổ)",
+    "sha256": "D7F99E632725DA1C16C6F9905F19B69745077F6F652A40F49D3EE19B154E548D",
+    "file_size": 89474061,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.21/MD_Down_v2.7.21.zip",
+    "zip_asset": "MD_Down_v2.7.21.zip",
+    "zip_sha256": "22F4BA4364321E12F920E3E57D9BADAE772A6F24397EC16BBB35284CEB7DDEF8",
+    "zip_file_size": 88776634,
+    "changelog": "- Bản nâng cấp MD Down v2.7.21 (gộp cải tiến từ v2.7.18 đến v2.7.21 cho mục Phim ngắn TikTok).\n- Quét Phim ngắn ổn định hơn khi trang TikTok tự tải lại giữa chừng; tự thử lại các bộ thiếu hoặc chưa lấy được tập và hiển thị thông báo tổng kết trung thực (đủ / thiếu một phần / lỗi kèm lý do tiếng Việt).\n- Hỗ trợ tải tiếp (HTTP Range 206) khi mạng bị ngắt giữa chừng thay vì phải tải lại từ đầu; tự kiểm tra kích thước và cấu trúc tệp MP4 sau khi tải (có 2 công tắc tùy chọn trong Cài đặt, mặc định bật cho Phim ngắn).\n- Đối chiếu danh sách tập cuối mỗi lượt tải, phát hiện tập thiếu/hỏng hoặc lỗ hổng số tập, tự làm mới link CDN nhanh và tự tải lại các tập còn thiếu (nối trực tiếp vào nút 'Tải lại tập lỗi').\n- Quét danh sách tập nhanh hơn, rút ngắn thời gian phản hồi nút Dừng xuống dưới 5 giây khi đang quét hoặc đang tải và đóng sạch trình duyệt.\n- Tự điều tiết số luồng tải khi máy chủ giới hạn tốc độ (403/429) và hiển thị số luồng thực tế đang chạy; giữ nguyên định dạng tên tệp, cấu trúc thư mục, archive và hoạt động của các tab khác.",
     "release_notes": [
-        "Vượt 100% lỗi chặn WAF 'net::ERR_HTTP_RESPONSE_CODE_FAILURE' khi quét & tải Phim ngắn TikTok",
-        "Xóa sạch dấu vết HeadlessChrome ở cả Cấp 1 & Cấp 2 (--headless=new + User-Agent Edge/Chrome thật + locale/timezone VN)",
-        "Tự động chuyển hướng sang /explore và trang chủ TikTok ngay trong cùng phiên nếu trang /@handle bị HTTP 403/429 WAF chặn, lấy đủ 100% tập phim",
-        "Sửa triệt để bug Failover không thử lại khi tắt Proxy, bổ sung backoff, phạt cooldown 120s cho Proxy dính WAF và tự mở trình duyệt thật vượt chặn ở lượt chốt cuối",
-        "Bắt chính xác mã HTTP 403/429/407/502 và giữ trọn PowerShell OTA Engine v2 tự cập nhật 1 chạm không lỗi DLL từ v2.7.16+"
+        "Quét Phim ngắn ổn định hơn khi trang TikTok tự tải lại giữa chừng và báo trạng thái kết quả trung thực",
+        "Tải tiếp khi đứt mạng (HTTP Range 206) và kiểm tra kích thước, cấu trúc tệp MP4 sau khi tải",
+        "Đối chiếu cuối mỗi lượt tải, tự làm mới link nhanh và tự tải lại các tập thiếu hoặc lỗi",
+        "Quét nhanh hơn, nút Dừng phản hồi nhanh dưới 5 giây cho cả lúc quét và lúc tải",
+        "Tự điều tiết số luồng tải khi gặp giới hạn 403/429 và hiển thị số luồng thực tế đang chạy"
     ],
-    "release_date": "2026-12-05"
+    "release_date": "2026-12-07"
 }
