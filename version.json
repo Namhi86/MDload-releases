@@ -1,23 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.21",
-    "tag": "v2.7.21",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.21/MDDown.exe",
+    "version": "2.7.22",
+    "tag": "v2.7.22",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.22/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "D7F99E632725DA1C16C6F9905F19B69745077F6F652A40F49D3EE19B154E548D",
-    "file_size": 89474061,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.21/MD_Down_v2.7.21.zip",
-    "zip_asset": "MD_Down_v2.7.21.zip",
-    "zip_sha256": "22F4BA4364321E12F920E3E57D9BADAE772A6F24397EC16BBB35284CEB7DDEF8",
-    "zip_file_size": 88776634,
-    "changelog": "- Bản nâng cấp MD Down v2.7.21 (gộp cải tiến từ v2.7.18 đến v2.7.21 cho mục Phim ngắn TikTok).\n- Quét Phim ngắn ổn định hơn khi trang TikTok tự tải lại giữa chừng; tự thử lại các bộ thiếu hoặc chưa lấy được tập và hiển thị thông báo tổng kết trung thực (đủ / thiếu một phần / lỗi kèm lý do tiếng Việt).\n- Hỗ trợ tải tiếp (HTTP Range 206) khi mạng bị ngắt giữa chừng thay vì phải tải lại từ đầu; tự kiểm tra kích thước và cấu trúc tệp MP4 sau khi tải (có 2 công tắc tùy chọn trong Cài đặt, mặc định bật cho Phim ngắn).\n- Đối chiếu danh sách tập cuối mỗi lượt tải, phát hiện tập thiếu/hỏng hoặc lỗ hổng số tập, tự làm mới link CDN nhanh và tự tải lại các tập còn thiếu (nối trực tiếp vào nút 'Tải lại tập lỗi').\n- Quét danh sách tập nhanh hơn, rút ngắn thời gian phản hồi nút Dừng xuống dưới 5 giây khi đang quét hoặc đang tải và đóng sạch trình duyệt.\n- Tự điều tiết số luồng tải khi máy chủ giới hạn tốc độ (403/429) và hiển thị số luồng thực tế đang chạy; giữ nguyên định dạng tên tệp, cấu trúc thư mục, archive và hoạt động của các tab khác.",
+    "sha256": "D9A1B774D1AB17C44B573233EE51A6A2EE1C5205C8C5181E3978C42FB508308C",
+    "file_size": 89532603,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.22/MD_Down_v2.7.22.zip",
+    "zip_asset": "MD_Down_v2.7.22.zip",
+    "zip_sha256": "F40841A161FFDB5D3681EACD66B0569329A2028AFD77A1A315B0BACBEE0145E0",
+    "zip_file_size": 88836076,
+    "changelog": "- Thêm khung \"Kênh đã lưu\" trong tab Phim ngắn TikTok: lưu danh sách kênh theo dõi, thêm ghi chú, nhập/xuất danh sách bằng tệp .txt.\n- Thêm nút \"Săn phim mới\": quét lần lượt các kênh đã lưu, báo bộ phim mới và tập mới, đánh dấu sẵn để bạn chọn tải.\n- Tập đã thấy nhưng chưa tải được hiển thị riêng là \"Chưa tải\" để không bỏ sót; tập đã tải trước đó sẽ tự động ẩn.\n- Hỗ trợ \"Bỏ qua\" bộ phim không muốn theo dõi để lượt săn nhanh hơn và bỏ đánh dấu lại khi cần; vẫn quét và tải thủ công bình thường.\n- Có nút Dừng, tự dừng lượt săn khi TikTok yêu cầu đăng nhập hoặc xác minh; chức năng tải và các tab khác giữ nguyên.",
     "release_notes": [
-        "Quét Phim ngắn ổn định hơn khi trang TikTok tự tải lại giữa chừng và báo trạng thái kết quả trung thực",
-        "Tải tiếp khi đứt mạng (HTTP Range 206) và kiểm tra kích thước, cấu trúc tệp MP4 sau khi tải",
-        "Đối chiếu cuối mỗi lượt tải, tự làm mới link nhanh và tự tải lại các tập thiếu hoặc lỗi",
-        "Quét nhanh hơn, nút Dừng phản hồi nhanh dưới 5 giây cho cả lúc quét và lúc tải",
-        "Tự điều tiết số luồng tải khi gặp giới hạn 403/429 và hiển thị số luồng thực tế đang chạy"
+        "Thêm khung \"Kênh đã lưu\" trong tab Phim ngắn TikTok: lưu danh sách kênh theo dõi, thêm ghi chú, nhập/xuất danh sách bằng tệp .txt",
+        "Thêm nút \"Săn phim mới\": quét lần lượt các kênh đã lưu, báo bộ phim mới và tập mới, đánh dấu sẵn để bạn chọn tải",
+        "Tập đã thấy nhưng chưa tải được hiển thị riêng là \"Chưa tải\" để không bỏ sót; tập đã tải trước đó sẽ tự động ẩn",
+        "Có thể \"Bỏ qua\" bộ phim không muốn theo dõi để lượt săn nhanh hơn và bỏ đánh dấu lại khi cần; vẫn tải thủ công được bình thường",
+        "Có nút Dừng, tự dừng lượt săn khi TikTok yêu cầu đăng nhập hoặc xác minh; chức năng tải và các tab khác giữ nguyên"
     ],
     "release_date": "2026-12-07"
 }
