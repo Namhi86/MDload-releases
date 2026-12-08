@@ -1,23 +1,21 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.22",
-    "tag": "v2.7.22",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.22/MDDown.exe",
+    "version": "2.7.23",
+    "tag": "v2.7.23",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.23/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "D9A1B774D1AB17C44B573233EE51A6A2EE1C5205C8C5181E3978C42FB508308C",
-    "file_size": 89532603,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.22/MD_Down_v2.7.22.zip",
-    "zip_asset": "MD_Down_v2.7.22.zip",
-    "zip_sha256": "F40841A161FFDB5D3681EACD66B0569329A2028AFD77A1A315B0BACBEE0145E0",
-    "zip_file_size": 88836076,
-    "changelog": "- Thêm khung \"Kênh đã lưu\" trong tab Phim ngắn TikTok: lưu danh sách kênh theo dõi, thêm ghi chú, nhập/xuất danh sách bằng tệp .txt.\n- Thêm nút \"Săn phim mới\": quét lần lượt các kênh đã lưu, báo bộ phim mới và tập mới, đánh dấu sẵn để bạn chọn tải.\n- Tập đã thấy nhưng chưa tải được hiển thị riêng là \"Chưa tải\" để không bỏ sót; tập đã tải trước đó sẽ tự động ẩn.\n- Hỗ trợ \"Bỏ qua\" bộ phim không muốn theo dõi để lượt săn nhanh hơn và bỏ đánh dấu lại khi cần; vẫn quét và tải thủ công bình thường.\n- Có nút Dừng, tự dừng lượt săn khi TikTok yêu cầu đăng nhập hoặc xác minh; chức năng tải và các tab khác giữ nguyên.",
+    "sha256": "BE88F14F4ECA02A218BA95867BE25874814F2BBCDEC1746C7432184406A7202C",
+    "file_size": 89535494,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.23/MD_Down_v2.7.23.zip",
+    "zip_asset": "MD_Down_v2.7.23.zip",
+    "zip_sha256": "F8B97C90370278A4CEE69897D42903DB02B35B721E6311584D2B3F4EE8DD05A5",
+    "zip_file_size": 88838681,
+    "changelog": "- Sửa lỗi phần mềm bị đơ, giật khi bấm Dừng lúc đang tải số lượng lớn ở tab Phim ngắn.\n- Sửa lỗi kẹt mãi ở dòng \"Đang dừng tiến trình Phim ngắn…\" khi dừng chức năng Tải trọn bộ phim đã chọn; giờ bấm Dừng là các nút mở lại sau vài giây.\n- Các tập đang tải dở sẽ hoàn tất tập hiện tại rồi mới dừng; các chức năng khác giữ nguyên.",
     "release_notes": [
-        "Thêm khung \"Kênh đã lưu\" trong tab Phim ngắn TikTok: lưu danh sách kênh theo dõi, thêm ghi chú, nhập/xuất danh sách bằng tệp .txt",
-        "Thêm nút \"Săn phim mới\": quét lần lượt các kênh đã lưu, báo bộ phim mới và tập mới, đánh dấu sẵn để bạn chọn tải",
-        "Tập đã thấy nhưng chưa tải được hiển thị riêng là \"Chưa tải\" để không bỏ sót; tập đã tải trước đó sẽ tự động ẩn",
-        "Có thể \"Bỏ qua\" bộ phim không muốn theo dõi để lượt săn nhanh hơn và bỏ đánh dấu lại khi cần; vẫn tải thủ công được bình thường",
-        "Có nút Dừng, tự dừng lượt săn khi TikTok yêu cầu đăng nhập hoặc xác minh; chức năng tải và các tab khác giữ nguyên"
+        "Sửa lỗi phần mềm bị đơ, giật khi bấm Dừng lúc đang tải số lượng lớn ở tab Phim ngắn.",
+        "Sửa lỗi kẹt mãi ở dòng \"Đang dừng tiến trình Phim ngắn…\" khi dừng chức năng Tải trọn bộ phim đã chọn; giờ bấm Dừng là các nút mở lại sau vài giây.",
+        "Các tập đang tải dở sẽ hoàn tất tập hiện tại rồi mới dừng; các chức năng khác giữ nguyên."
     ],
-    "release_date": "2026-12-07"
+    "release_date": "2026-12-08"
 }
