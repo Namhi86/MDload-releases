@@ -1,21 +1,23 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.7.23",
-    "tag": "v2.7.23",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.23/MDDown.exe",
+    "version": "2.8.0",
+    "tag": "v2.8.0",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.0/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "BE88F14F4ECA02A218BA95867BE25874814F2BBCDEC1746C7432184406A7202C",
-    "file_size": 89535494,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.7.23/MD_Down_v2.7.23.zip",
-    "zip_asset": "MD_Down_v2.7.23.zip",
-    "zip_sha256": "F8B97C90370278A4CEE69897D42903DB02B35B721E6311584D2B3F4EE8DD05A5",
-    "zip_file_size": 88838681,
-    "changelog": "- Sửa lỗi phần mềm bị đơ, giật khi bấm Dừng lúc đang tải số lượng lớn ở tab Phim ngắn.\n- Sửa lỗi kẹt mãi ở dòng \"Đang dừng tiến trình Phim ngắn…\" khi dừng chức năng Tải trọn bộ phim đã chọn; giờ bấm Dừng là các nút mở lại sau vài giây.\n- Các tập đang tải dở sẽ hoàn tất tập hiện tại rồi mới dừng; các chức năng khác giữ nguyên.",
+    "sha256": "E0655B728FC40FF9688B81364F663C86C2259110E7F099DBA3B9BDB1300F272A",
+    "file_size": 89852160,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.0/MD_Down_v2.8.0.zip",
+    "zip_asset": "MD_Down_v2.8.0.zip",
+    "zip_sha256": "322641A9B56330608F9CA820B1637FF9D1BEE963DE74DF74F9001D04806D06EA",
+    "zip_file_size": 89155979,
+    "changelog": "- Mới: Điều khiển MD Down từ xa qua Telegram — dán link kênh phim ngắn vào bot riêng của bạn, máy tự quét và tải trọn bộ, nhắn tiến độ và kết quả về điện thoại.\n- Mới: Chế độ treo máy siêu nhẹ — cửa sổ nhỏ, ít tốn máy, chạy 24/24 để nhận lệnh từ xa; có thể tự mở cùng Windows.\n- Mới: Tự săn phim mới mỗi ngày theo giờ Việt Nam, gom video tải về theo từng ngày trong thư mục \"Phim mới quét\"; máy tắt qua giờ thì tự chạy bù khi mở lại.\n- Mới: Kênh video đã lưu — theo dõi kênh TikTok thường, tự tải video mới đăng (lệnh \"săn video\").\n- Các tính năng mới đều TẮT sẵn, chỉ hoạt động khi bạn bật trong Cài đặt → Điều khiển qua Telegram. Các chức năng cũ giữ nguyên.",
     "release_notes": [
-        "Sửa lỗi phần mềm bị đơ, giật khi bấm Dừng lúc đang tải số lượng lớn ở tab Phim ngắn.",
-        "Sửa lỗi kẹt mãi ở dòng \"Đang dừng tiến trình Phim ngắn…\" khi dừng chức năng Tải trọn bộ phim đã chọn; giờ bấm Dừng là các nút mở lại sau vài giây.",
-        "Các tập đang tải dở sẽ hoàn tất tập hiện tại rồi mới dừng; các chức năng khác giữ nguyên."
+        "Mới: Điều khiển MD Down từ xa qua Telegram — dán link kênh phim ngắn vào bot riêng của bạn, máy tự quét và tải trọn bộ, nhắn tiến độ và kết quả về điện thoại.",
+        "Mới: Chế độ treo máy siêu nhẹ — cửa sổ nhỏ, ít tốn máy, chạy 24/24 để nhận lệnh từ xa; có thể tự mở cùng Windows.",
+        "Mới: Tự săn phim mới mỗi ngày theo giờ Việt Nam, gom video tải về theo từng ngày trong thư mục \"Phim mới quét\"; máy tắt qua giờ thì tự chạy bù khi mở lại.",
+        "Mới: Kênh video đã lưu — theo dõi kênh TikTok thường, tự tải video mới đăng (lệnh \"săn video\").",
+        "Các tính năng mới đều TẮT sẵn, chỉ hoạt động khi bạn bật trong Cài đặt → Điều khiển qua Telegram. Các chức năng cũ giữ nguyên."
     ],
-    "release_date": "2026-12-08"
+    "release_date": "2026-12-09"
 }
