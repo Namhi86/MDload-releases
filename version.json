@@ -1,23 +1,21 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.8.0",
-    "tag": "v2.8.0",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.0/MDDown.exe",
+    "version": "2.8.1",
+    "tag": "v2.8.1",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.1/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "E0655B728FC40FF9688B81364F663C86C2259110E7F099DBA3B9BDB1300F272A",
-    "file_size": 89852160,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.0/MD_Down_v2.8.0.zip",
-    "zip_asset": "MD_Down_v2.8.0.zip",
-    "zip_sha256": "322641A9B56330608F9CA820B1637FF9D1BEE963DE74DF74F9001D04806D06EA",
-    "zip_file_size": 89155979,
-    "changelog": "- Mới: Điều khiển MD Down từ xa qua Telegram — dán link kênh phim ngắn vào bot riêng của bạn, máy tự quét và tải trọn bộ, nhắn tiến độ và kết quả về điện thoại.\n- Mới: Chế độ treo máy siêu nhẹ — cửa sổ nhỏ, ít tốn máy, chạy 24/24 để nhận lệnh từ xa; có thể tự mở cùng Windows.\n- Mới: Tự săn phim mới mỗi ngày theo giờ Việt Nam, gom video tải về theo từng ngày trong thư mục \"Phim mới quét\"; máy tắt qua giờ thì tự chạy bù khi mở lại.\n- Mới: Kênh video đã lưu — theo dõi kênh TikTok thường, tự tải video mới đăng (lệnh \"săn video\").\n- Các tính năng mới đều TẮT sẵn, chỉ hoạt động khi bạn bật trong Cài đặt → Điều khiển qua Telegram. Các chức năng cũ giữ nguyên.",
+    "sha256": "8D6EE2DD7B5B3530843BCF5DE7D16FD9257F2A92AB9E7E6EA3F1FBB6E28D216B",
+    "file_size": 89862671,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.8.1/MD_Down_v2.8.1.zip",
+    "zip_asset": "MD_Down_v2.8.1.zip",
+    "zip_sha256": "F4FAEBC514BBF70729235DA6115F53BA7B84A995D172020401F52EBA435DE2BF",
+    "zip_file_size": 89204031,
+    "changelog": "- Sửa lỗi quét và tải video bị hỏng khi danh sách Proxy có lẫn proxy chết: phần mềm tự kiểm tra nhanh, tự bỏ qua các proxy không kết nối được và chỉ xoay vòng trên các proxy đang sống.\n- Khi đang quét hoặc tải mà gặp proxy bị lỗi kết nối, sai xác thực hoặc bị chặn, phần mềm tự động đổi sang proxy sống khác để tiếp tục thay vì dừng báo lỗi.\n- Áp dụng cho cả tab Quét & Tải video và tính năng Săn video mới; khi tắt Proxy hoặc chỉ dùng 1 proxy, hoạt động giữ nguyên như trước.",
     "release_notes": [
-        "Mới: Điều khiển MD Down từ xa qua Telegram — dán link kênh phim ngắn vào bot riêng của bạn, máy tự quét và tải trọn bộ, nhắn tiến độ và kết quả về điện thoại.",
-        "Mới: Chế độ treo máy siêu nhẹ — cửa sổ nhỏ, ít tốn máy, chạy 24/24 để nhận lệnh từ xa; có thể tự mở cùng Windows.",
-        "Mới: Tự săn phim mới mỗi ngày theo giờ Việt Nam, gom video tải về theo từng ngày trong thư mục \"Phim mới quét\"; máy tắt qua giờ thì tự chạy bù khi mở lại.",
-        "Mới: Kênh video đã lưu — theo dõi kênh TikTok thường, tự tải video mới đăng (lệnh \"săn video\").",
-        "Các tính năng mới đều TẮT sẵn, chỉ hoạt động khi bạn bật trong Cài đặt → Điều khiển qua Telegram. Các chức năng cũ giữ nguyên."
+        "Sửa lỗi quét và tải video bị hỏng khi danh sách Proxy có lẫn proxy chết: phần mềm tự kiểm tra nhanh, tự bỏ qua các proxy không kết nối được và chỉ xoay vòng trên các proxy đang sống.",
+        "Khi đang quét hoặc tải mà gặp proxy bị lỗi kết nối, sai xác thực hoặc bị chặn, phần mềm tự động đổi sang proxy sống khác để tiếp tục thay vì dừng báo lỗi.",
+        "Áp dụng cho cả tab Quét & Tải video và tính năng Săn video mới; khi tắt Proxy hoặc chỉ dùng 1 proxy, hoạt động giữ nguyên như trước."
     ],
-    "release_date": "2026-12-09"
+    "release_date": "2026-12-10"
 }
