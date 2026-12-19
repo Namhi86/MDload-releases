@@ -1,24 +1,22 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.9.0",
-    "tag": "v2.9.0",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.0/MDDown.exe",
+    "version": "2.9.1",
+    "tag": "v2.9.1",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.1/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "3B1F97483EE4F1200C71F07DE37EF5EF3F613B10DCE53C43BF29AE30D4A63C3F",
-    "file_size": 90127305,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.0/MD_Down_v2.9.0.zip",
-    "zip_asset": "MD_Down_v2.9.0.zip",
-    "zip_sha256": "4F20A913541F6150A76F64C092239D7870AE906D29936B7AD775EDF71E9FFB8B",
-    "zip_file_size": 89468798,
-    "changelog": "- Thêm lại TikTok Shop: quét sản phẩm theo kênh, tìm và tải video theo sản phẩm.\n- Sửa lỗi quét Phim ngắn báo nhầm kênh không có phim khi proxy bị chặn; tự chuyển sang kết nối trực tiếp.\n- Cải thiện quét và tải Facebook, Threads, Douyin, Pinterest; báo rõ khi trang cần đăng nhập hoặc bị chặn tạm.\n- Kiểm tra tệp sau khi tải, không còn báo xong khi video hỏng hoặc không có hình.\n- Ngừng hai tab Facebook Affiliate và Instagram Affiliate. Quét và tải video Facebook, Instagram vẫn hoạt động bình thường.\n- Lưu ý: một số trang Pinterest, Facebook, Douyin cần đăng nhập tài khoản mới quét được.",
+    "sha256": "789102BF1154B05BD4723381A06C0F694454E7AD11D92F8EE09BE8C7023A9B70",
+    "file_size": 90132679,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.1/MD_Down_v2.9.1.zip",
+    "zip_asset": "MD_Down_v2.9.1.zip",
+    "zip_sha256": "C37A9805EEC015D021985FAA3A73AA881F5105D4814644AE12855E5F900EF053",
+    "zip_file_size": 89473861,
+    "changelog": "- Sửa lỗi lối tắt ngoài màn hình chính (Desktop) và Startup có thể bị đổi trỏ vào thư mục tạm khi mở thử phần mềm trong file nén ZIP hoặc thư mục tạm.\n- Không tự ghi đè lối tắt đang trỏ tới bản MD Down cố định khác còn tồn tại; cập nhật tự động (OTA) tại chỗ vẫn giữ nguyên lối tắt đúng.\n- Nhắc người dùng giải nén ra thư mục cố định nếu đang chạy trực tiếp từ thư mục tạm hoặc file ZIP.\n- Bao gồm đầy đủ các nâng cấp của v2.9.0: thêm lại TikTok Shop, sửa quét Phim ngắn khi proxy bị chặn, cải thiện quét/tải đa nền tảng và kiểm tra tệp video sau tải.",
     "release_notes": [
-        "Thêm lại TikTok Shop: quét sản phẩm theo kênh, tìm và tải video theo sản phẩm.",
-        "Sửa lỗi quét Phim ngắn báo nhầm kênh không có phim khi proxy bị chặn; tự chuyển sang kết nối trực tiếp.",
-        "Cải thiện quét và tải Facebook, Threads, Douyin, Pinterest; báo rõ khi trang cần đăng nhập hoặc bị chặn tạm.",
-        "Kiểm tra tệp sau khi tải, không còn báo xong khi video hỏng hoặc không có hình.",
-        "Ngừng hai tab Facebook Affiliate và Instagram Affiliate. Quét và tải video Facebook, Instagram vẫn hoạt động bình thường.",
-        "Lưu ý: một số trang Pinterest, Facebook, Douyin cần đăng nhập tài khoản mới quét được."
+        "Sửa lỗi lối tắt ngoài màn hình chính (Desktop) và Startup có thể bị đổi trỏ vào thư mục tạm khi mở thử phần mềm trong file nén ZIP hoặc thư mục tạm.",
+        "Không tự ghi đè lối tắt đang trỏ tới bản MD Down cố định khác còn tồn tại; cập nhật tự động (OTA) tại chỗ vẫn giữ nguyên lối tắt đúng.",
+        "Nhắc người dùng giải nén ra thư mục cố định nếu đang chạy trực tiếp từ thư mục tạm hoặc file ZIP.",
+        "Bao gồm đầy đủ các nâng cấp của v2.9.0: thêm lại TikTok Shop, sửa quét Phim ngắn khi proxy bị chặn, cải thiện quét/tải đa nền tảng và kiểm tra tệp video sau tải."
     ],
-    "release_date": "2026-12-16"
+    "release_date": "2026-12-19"
 }
