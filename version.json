@@ -1,22 +1,22 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.9.1",
-    "tag": "v2.9.1",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.1/MDDown.exe",
+    "version": "2.9.2",
+    "tag": "v2.9.2",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.2/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "789102BF1154B05BD4723381A06C0F694454E7AD11D92F8EE09BE8C7023A9B70",
-    "file_size": 90132679,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.1/MD_Down_v2.9.1.zip",
-    "zip_asset": "MD_Down_v2.9.1.zip",
-    "zip_sha256": "C37A9805EEC015D021985FAA3A73AA881F5105D4814644AE12855E5F900EF053",
-    "zip_file_size": 89473861,
-    "changelog": "- Sửa lỗi lối tắt ngoài màn hình chính (Desktop) và Startup có thể bị đổi trỏ vào thư mục tạm khi mở thử phần mềm trong file nén ZIP hoặc thư mục tạm.\n- Không tự ghi đè lối tắt đang trỏ tới bản MD Down cố định khác còn tồn tại; cập nhật tự động (OTA) tại chỗ vẫn giữ nguyên lối tắt đúng.\n- Nhắc người dùng giải nén ra thư mục cố định nếu đang chạy trực tiếp từ thư mục tạm hoặc file ZIP.\n- Bao gồm đầy đủ các nâng cấp của v2.9.0: thêm lại TikTok Shop, sửa quét Phim ngắn khi proxy bị chặn, cải thiện quét/tải đa nền tảng và kiểm tra tệp video sau tải.",
+    "sha256": "21527ED08C6AC10F3D459CBD9C6B08926637E8135727761A4D0D9607485D72EB",
+    "file_size": 85780275,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.2/MD_Down_v2.9.2.zip",
+    "zip_asset": "MD_Down_v2.9.2.zip",
+    "zip_sha256": "A6B1BC1DE89986F8EDCE287B323438F1FE5FA51D25B5EBEB87BDF2626B34523A",
+    "zip_file_size": 84623245,
+    "changelog": "- Mở phần mềm nhanh hơn.\n- Kéo đổi kích thước cửa sổ mượt hơn, giảm đơ khi đang tải nhiều video.\n- Sửa lỗi căn cột bảng video trong TikTok Shop.\n- Tự dọn tệp tạm cũ của MD Down.",
     "release_notes": [
-        "Sửa lỗi lối tắt ngoài màn hình chính (Desktop) và Startup có thể bị đổi trỏ vào thư mục tạm khi mở thử phần mềm trong file nén ZIP hoặc thư mục tạm.",
-        "Không tự ghi đè lối tắt đang trỏ tới bản MD Down cố định khác còn tồn tại; cập nhật tự động (OTA) tại chỗ vẫn giữ nguyên lối tắt đúng.",
-        "Nhắc người dùng giải nén ra thư mục cố định nếu đang chạy trực tiếp từ thư mục tạm hoặc file ZIP.",
-        "Bao gồm đầy đủ các nâng cấp của v2.9.0: thêm lại TikTok Shop, sửa quét Phim ngắn khi proxy bị chặn, cải thiện quét/tải đa nền tảng và kiểm tra tệp video sau tải."
+        "Mở phần mềm nhanh hơn.",
+        "Kéo đổi kích thước cửa sổ mượt hơn, giảm đơ khi đang tải nhiều video.",
+        "Sửa lỗi căn cột bảng video trong TikTok Shop.",
+        "Tự dọn tệp tạm cũ của MD Down."
     ],
     "release_date": "2026-12-19"
 }
