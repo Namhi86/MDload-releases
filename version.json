@@ -1,22 +1,22 @@
 {
     "app": "MD Down",
     "app_name": "MD Down",
-    "version": "2.9.2",
-    "tag": "v2.9.2",
-    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.2/MDDown.exe",
+    "version": "2.9.3",
+    "tag": "v2.9.3",
+    "download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.3/MDDown.exe",
     "asset": "MDDown.exe",
-    "sha256": "21527ED08C6AC10F3D459CBD9C6B08926637E8135727761A4D0D9607485D72EB",
-    "file_size": 85780275,
-    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.2/MD_Down_v2.9.2.zip",
-    "zip_asset": "MD_Down_v2.9.2.zip",
-    "zip_sha256": "A6B1BC1DE89986F8EDCE287B323438F1FE5FA51D25B5EBEB87BDF2626B34523A",
-    "zip_file_size": 84623245,
-    "changelog": "- Mở phần mềm nhanh hơn.\n- Kéo đổi kích thước cửa sổ mượt hơn, giảm đơ khi đang tải nhiều video.\n- Sửa lỗi căn cột bảng video trong TikTok Shop.\n- Tự dọn tệp tạm cũ của MD Down.",
+    "sha256": "E9E3E83876FCC611DE1DF23FC4CC5C6FB7E272B6CD0590118D256D0C4EB2EB52",
+    "file_size": 85811067,
+    "zip_download_url": "https://github.com/Namhi86/MDload-releases/releases/download/v2.9.3/MD_Down_v2.9.3.zip",
+    "zip_asset": "MD_Down_v2.9.3.zip",
+    "zip_sha256": "7E969F4CCDB2B764B932C6E37DA3FAEE53D2706E0EE8F1347BF758B236BB331B",
+    "zip_file_size": 84648659,
+    "changelog": "- Quét được link fanpage Facebook, gộp cả Reels và Video. Muốn lấy đủ video cần đăng nhập Facebook trong phần mềm.\n- Đăng nhập bằng cách dán cookie hoặc bằng trình duyệt riêng của phần mềm.\n- Phần mềm dùng trình duyệt riêng, tự tải khoảng 200 MB trong lần đầu sử dụng.\n- Báo rõ khi trang Facebook giới hạn người xem hoặc phiên đăng nhập hết hạn.",
     "release_notes": [
-        "Mở phần mềm nhanh hơn.",
-        "Kéo đổi kích thước cửa sổ mượt hơn, giảm đơ khi đang tải nhiều video.",
-        "Sửa lỗi căn cột bảng video trong TikTok Shop.",
-        "Tự dọn tệp tạm cũ của MD Down."
+        "Quét được link fanpage Facebook, gộp cả Reels và Video. Muốn lấy đủ video cần đăng nhập Facebook trong phần mềm.",
+        "Đăng nhập bằng cách dán cookie hoặc bằng trình duyệt riêng của phần mềm.",
+        "Phần mềm dùng trình duyệt riêng, tự tải khoảng 200 MB trong lần đầu sử dụng.",
+        "Báo rõ khi trang Facebook giới hạn người xem hoặc phiên đăng nhập hết hạn."
     ],
-    "release_date": "2026-12-19"
+    "release_date": "2026-12-22"
 }
